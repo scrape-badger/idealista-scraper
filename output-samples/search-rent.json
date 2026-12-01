@@ -1,0 +1,2336 @@
+{
+  "elementList": [
+    {
+      "propertyCode": "33598762",
+      "url": "https://www.idealista.pt/imovel/33598762/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3qbd7W1dwwLd3oM9wj3DAiA98j1m6jL?Expires=1796244924&Signature=MEYCIQC~nN~kQCSVg0OIRzratnXH5b~yk2KHj7XH4qYXwN6i4AIhANpTcwV8xVkUsF6CQReAzdz~f8ts0vv5qOgTPNCyQYWe&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": null,
+      "numPhotos": 49,
+      "price": 2200.0,
+      "priceInfo": {
+        "price": {
+          "amount": 2200.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 33.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 66.0,
+      "rooms": 1,
+      "bathrooms": 1,
+      "floor": "5",
+      "exterior": null,
+      "hasLift": true,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": false,
+        "hasAirConditioning": true,
+        "hasBoxRoom": false,
+        "hasGarden": true
+      },
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Piso T1 en Avenida António Augusto de Aguiar, 7, Bairro Azul - Parque Eduardo VII, Avenidas Novas",
+      "province": "Lisboa",
+      "municipality": "Avenidas Novas",
+      "district": "Bairro Azul - Parque Eduardo VII",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-057-57-03",
+      "latitude": 38.728675,
+      "longitude": -9.1493483,
+      "showAddress": true,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Piso T1 en Avenida António Augusto de Aguiar, 7, Bairro Azul - Parque Eduardo VII, Avenidas Novas",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3qbd7W1dwwLd3oM9wj3DAiA98j1m6jL?Expires=1796244924&Signature=MEYCIQDekqdLnxQpe8GW~WiQ54oO0SP2PLzUiyrJUhpp3bxsFwIhALFgad3M6VuVZzdQHXibRkGPyzFZzCyUaJN1On~~Dh7j&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "views",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "EUROHOMES PORTUGAL",
+        "contactName": "EUROHOMES PORTUGAL",
+        "userType": "professional",
+        "agencyLogo": null,
+        "contactMethod": "all",
+        "micrositeShortName": "aspraise4ever",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218763962",
+          "formattedPhone": "218 76 39 62",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218763962",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": true,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796158228000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517455",
+      "url": "https://www.idealista.pt/imovel/35517455/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd_eAd3q1dx4-d_f3PnqACz4MgMj1m6jL?Expires=1796244924&Signature=MEUCIDfkFPubw9o7zn89p92u7Ee7hY3Jj7cKsLRL7mi9AZqNAiEA21TArKbohGhhZwa6yh~c0pkDBoOGqK5~1DE9Z98dqoc_&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "1415",
+      "numPhotos": 20,
+      "price": 1900.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1900.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 16.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 120.0,
+      "rooms": 3,
+      "bathrooms": 2,
+      "floor": null,
+      "exterior": null,
+      "hasLift": null,
+      "features": null,
+      "parkingSpace": null,
+      "address": "Piso T3 en Av. Estados Unidos da América, Alvalade",
+      "province": "Lisboa",
+      "municipality": "Alvalade",
+      "district": "Av. Estados Unidos da América",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-054-54-05",
+      "latitude": 38.7468916,
+      "longitude": -9.1417921,
+      "showAddress": false,
+      "description": "T3 con Balcón / Alvalade (Av. Roma) / Sin Muebles / Alquiler mensual 1.900€ Edificio en buen estado / Piso totalmente reformado Buenos acabados / Área 120 m2 / 2 Ascensores Recibidor / Salón doble con balcón / Cocina sin electrodomésticos / Despensa 3 Dormitorios / 2 Baños completos con ventana / Pisos de madera. Apartamento soleado. Excelente ubicación. Zona con comercio, servicios y transporte. Piso: 8vo piso Renta mensual 1.900€. Nota:  Disponible en diciembre de 2026. Para obtener más información o programar una visita, póngase en contacto con: Alexandre Gonçalves TM: Visita nuestro sitio web.",
+      "suggestedTexts": {
+        "title": "Piso T3 en Av. Estados Unidos da América, Alvalade",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd_eAd3q1dx4-d_f3PnqACz4MgMj1m6jL?Expires=1796244924&Signature=MEQCIHqTAtF6sC~D5oHEzEZtzz-WlEtrOZVQwvoTF0QAC1ODAiAzCQsx03YDKmgKPuKy1K~s44-XtTqT2hKWZGrgUhY1yg__&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "room",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "Alex Imobiliária",
+        "contactName": "Alexandre",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.pt/cf/3f/eb/alex-imobiliaria.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "alex-imobiliaria",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218740381",
+          "formattedPhone": "218 74 03 81",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218740381",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796158179000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517261",
+      "url": "https://www.idealista.pt/imovel/35517261/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdz4-dwt6d6MMd_f3PnqAJXoLesj1m6jL?Expires=1796244924&Signature=MEQCICY7b5aEXwvGy5zWZt6C88TAhjmI~aKExsnO6ueaS0oyAiAlZ5xDH8Ny9HaBvOAJin6oMRNtvTWSXiKv5JsrEIdEtA__&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": null,
+      "numPhotos": 10,
+      "price": 1275.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1275.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 14.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 92.0,
+      "rooms": 2,
+      "bathrooms": 1,
+      "floor": "1",
+      "exterior": null,
+      "hasLift": true,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": false,
+        "hasAirConditioning": false,
+        "hasBoxRoom": true,
+        "hasGarden": false
+      },
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Piso T2 en Rua Professor Alfredo de Sousa, 6 , 1ºc, Telheiras, Lumiar",
+      "province": "Lisboa",
+      "municipality": "Lumiar",
+      "district": "Telheiras",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-018-18-06",
+      "latitude": 38.7699558,
+      "longitude": -9.1709386,
+      "showAddress": true,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Piso T2 en Rua Professor Alfredo de Sousa, 6 , 1ºc, Telheiras, Lumiar",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdz4-dwt6d6MMd_f3PnqAJXoLesj1m6jL?Expires=1796244924&Signature=MEUCIEtxUaSmwFFdHLev0f0a3ySFtNxNhx47qCEb4uErLEfrAiEA1AzJwc7ykwzYhgOQsoY~w76LYBkH~SNFcSJEbAEHpSs_&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "bedroom",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": null,
+        "contactName": "Maria",
+        "userType": "private",
+        "agencyLogo": null,
+        "contactMethod": "phone",
+        "micrositeShortName": null,
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "912272747",
+          "formattedPhone": "912 27 27 47",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351912272747",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": true,
+        "needLoginForPhone": true
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796157171000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517388",
+      "url": "https://www.idealista.pt/imovel/35517388/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwijdwsMdx4ld_f3PnqAoyUIJcj1m6jL?Expires=1796244924&Signature=MEQCIFAF4R-xfxUFDJiUwRVNG5lyvyZ7UD8FEglZHssyTrWEAiAokwuK1tZvSwNRrWzX~7XCwtRiIOrR8Mvypgzq-CHxlQ__&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": null,
+      "numPhotos": 9,
+      "price": 1100.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1100.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 28.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 40.0,
+      "rooms": 1,
+      "bathrooms": 1,
+      "floor": "bj",
+      "exterior": null,
+      "hasLift": false,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": false,
+        "hasAirConditioning": true,
+        "hasBoxRoom": false,
+        "hasGarden": false
+      },
+      "parkingSpace": null,
+      "address": "Piso T1 en Beco do Forno do Sol, 5, Graça, São Vicente",
+      "province": "Lisboa",
+      "municipality": "São Vicente",
+      "district": "Graça",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-067-67-03",
+      "latitude": 38.7183931,
+      "longitude": -9.1288539,
+      "showAddress": true,
+      "description": "¿Está pensando en venir a la soleada metrópolis de Lisboa? Si aún no ha encontrado un lugar genial donde quedarse, ¡dele una oportunidad a este apartamento en la zona de Graça! Situado al lado de varios puntos de interés, el apartamento consta de un dormitorio acogedor con una cama grande, una cocina equipada donde podrá preparar sus comidas diarias con facilidad y un baño. Le resultará fácil moverse por la ciudad usando las diversas conexiones de transporte cercanas, y también encontrará algunos puntos en las proximidades - como el Panteón Nacional - ¡que definitivamente vale la pena visitar!",
+      "suggestedTexts": {
+        "title": "Piso T1 en Beco do Forno do Sol, 5, Graça, São Vicente",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwijdwsMdx4ld_f3PnqAoyUIJcj1m6jL?Expires=1796244924&Signature=MEUCIQC7tc3zQUeclBMFVW95-24IiFN33oFqhxxZdjUsmapi3gIgV1~d1VkKyw1DFgNHFLiV6LMjz4JSz8VzwiP8xD-QEVA_&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "energyCertification",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": null,
+        "contactName": "Jorge Joaquim",
+        "userType": "private",
+        "agencyLogo": null,
+        "contactMethod": "email",
+        "micrositeShortName": null,
+        "totalAds": 0,
+        "phone1": null,
+        "phone2": null,
+        "needLoginForContact": true,
+        "needLoginForPhone": true
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796155212000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "29590544",
+      "url": "https://www.idealista.pt/imovel/29590544/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6j3dwwld5u1d4AMCKOjBnqAyPWbqMs?Expires=1796244924&Signature=MEYCIQCAgvI4HSb~2J11zuIFBkcLd46vVOkVBytLkfX8nhz62gIhAOtbz0DeIQO4SMFqTVcgTkgfxkP3TX8OC~ZzRa6thJ1G&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": null,
+      "numPhotos": 19,
+      "price": 1300.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1300.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 29.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 45.0,
+      "rooms": 1,
+      "bathrooms": 1,
+      "floor": "3",
+      "exterior": null,
+      "hasLift": true,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": false,
+        "hasAirConditioning": false,
+        "hasBoxRoom": true,
+        "hasGarden": false
+      },
+      "parkingSpace": null,
+      "address": "Piso T1 en Travessa Conceição da Glória, 7, Amoreiras - Rato, Santo António",
+      "province": "Lisboa",
+      "municipality": "Santo António",
+      "district": "Amoreiras - Rato",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-066-66-02",
+      "latitude": 38.7166009,
+      "longitude": -9.1468519,
+      "showAddress": true,
+      "description": "Disponible a partir de septiembre.",
+      "suggestedTexts": {
+        "title": "Piso T1 en Travessa Conceição da Glória, 7, Amoreiras - Rato, Santo António",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6j3dwwld5u1d4AMCKOjBnqAyPWbqMs?Expires=1796244924&Signature=MEUCIQDwI0F-Sj9V-mz70CSPzO6k5hwOHJL7BVF3Q0~Zu2YPzgIgMXJHgvAk6JF08c3qcLw8~puudpPlXBC5UM6yJVwv~Jo_&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "views",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": null,
+        "contactName": "Jorge Cabral",
+        "userType": "private",
+        "agencyLogo": null,
+        "contactMethod": "email",
+        "micrositeShortName": null,
+        "totalAds": 0,
+        "phone1": null,
+        "phone2": null,
+        "needLoginForContact": true,
+        "needLoginForPhone": true
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796151472000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35514117",
+      "url": "https://www.idealista.pt/imovel/35514117/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdyXad5sIdwgId_f3PgajgAuAo8j1m6jL?Expires=1796244924&Signature=MEYCIQCM3v2w9ZSvWNwAaYaLr~DMnF-L~cTkAtpAR8rDHpAX-wIhANaWpDN1kCd1xn5LPYHxVaMZF90OCl4o~hTgSgQVPmdE&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": null,
+      "numPhotos": 29,
+      "price": 2000.0,
+      "priceInfo": {
+        "price": {
+          "amount": 2000.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 17.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 115.0,
+      "rooms": 3,
+      "bathrooms": 2,
+      "floor": "bj",
+      "exterior": null,
+      "hasLift": false,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": true,
+        "hasAirConditioning": true,
+        "hasBoxRoom": true,
+        "hasGarden": false
+      },
+      "parkingSpace": null,
+      "address": "Piso T3 en Rua Saraiva de Carvalho, 40, Largo do Rato - Estrela, Campo de Ourique",
+      "province": "Lisboa",
+      "municipality": "Campo de Ourique",
+      "district": "Largo do Rato - Estrela",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-059-59-04",
+      "latitude": 38.7173274,
+      "longitude": -9.1602332,
+      "showAddress": true,
+      "description": "T3 totalmente remodelado con suite y patio privado - Lisboa, Campo de Ourique. Apartamento T3 ubicado en una de las zonas más nobles y privilegiadas de Lisboa, ideal para familias que buscan comodidad, modernidad, tranquilidad y una ubicación central. Totalmente remodelado, el inmueble presenta acabados contemporáneos, suelo en tono madera, iluminación LED empotrada e indirecta, revestimientos modernos e instalaciones sanitarias con inodoros suspendidos. Características del inmueble: - 3 dormitorios, siendo uno de ellos suite; - Cocina moderna, totalmente equipada; - Armarios empotrados en el hall de entrada, cocina, dormitorio de la suite y en los baños; - Aire acondicionado reversible en todas las estancias, con función de calefacción y refrigeración; - Patio privado con zona de lavandería, lavadora y trastero; - Apartamento totalmente eléctrico, sin gas; - Puerta de entrada blindada; - Todas las ventanas son de doble acristalamiento y eléctricas. Las ventanas del dormitorio principal (suite) y del segundo dormitorio cuentan con película de privacidad; - Planta baja, proporcionando mayor comodidad y facilidad de acceso; - Apartamento luminoso, ventilado y situado en un vecindario tranquilo. Ubicación privilegiada: - A 300 metros del Pingo Doce; - A 350 metros del Jardim da Estrela; - A 400 metros de la estación de metro de Rato; - A 10 minutos a pie del Centro Comercial Amoreiras; - Diversas paradas de autobús en las proximidades; - Comercio, servicios, escuelas y restauración en el entorno. Una excelente oportunidad para quien busca vivir en el centro de Lisboa, sin renunciar a la tranquilidad y la comodidad de un espacio exterior privado. Información adicional: - El apartamento se alquilará sin muebles, manteniendo la cocina totalmente equipada, con lavadora, terraza con mobiliario + barbacoa. - Ideal para familias y parejas que busquen estabilidad, valoren la conservación del inmueble y pretendan un contrato de alquiler de larga duración. Condiciones de alquiler: - Documento de identificación de los futuros titulares del contrato; - Última declaración de la renta (IRS) y su respectiva nota de liquidación; - Tres últimos recibos de sueldo o comprobantes de ingresos; - Información sobre el estado civil de los titulares del contrato; - Pago inicial de dos fianzas y un mes de alquiler. Disponible para habitar a partir de enero de 2027.",
+      "suggestedTexts": {
+        "title": "Piso T3 en Rua Saraiva de Carvalho, 40, Largo do Rato - Estrela, Campo de Ourique",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdyXad5sIdwgId_f3PgajgAuAo8j1m6jL?Expires=1796244924&Signature=MEQCIE8B7cL0~McxcdTqgfTJHHMlmw4dY1ZMoakYwkEBxMoeAiAlkVFdNRjUJ5uEs3o4VnKxXB~E2Dgc3mi4Jh7vrR9jdw__&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "livingRoom",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://st3v.idealista.pt/ce/00/00/338291791.mp4",
+            "thumbnail": "https://st3v.idealista.pt/ce/00/00/d_0_338291791.jpg",
+            "multimediaId": 338291791,
+            "hasExternalVideoPlayer": false,
+            "isProfessionalVideo": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null
+          }
+        ],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": null,
+        "contactName": "PORTUGAL INDICA CREATIVE PARTNER",
+        "userType": "private",
+        "agencyLogo": null,
+        "contactMethod": "email",
+        "micrositeShortName": null,
+        "totalAds": 0,
+        "phone1": null,
+        "phone2": null,
+        "needLoginForContact": true,
+        "needLoginForPhone": true
+      },
+      "hasVideo": true,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796150788000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "32681825",
+      "url": "https://www.idealista.pt/imovel/32681825/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6Ojd3rad7X3d_f3DHoGCwx6o8j1m6jL?Expires=1796244924&Signature=MEUCIQCVGSbk6JkWKbdmV2nhWMTuyikiXsSj2D85JWs-8XSr5QIgYG4aaG3Bc0n8glFsV3Z7bsQDCayyJcwHXRF0lKNg-NY_&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": null,
+      "numPhotos": 31,
+      "price": 2950.0,
+      "priceInfo": {
+        "price": {
+          "amount": 2950.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": {
+            "formerPrice": 3300.0,
+            "priceDropValue": 350.0,
+            "priceDropPercentage": 11.0
+          }
+        }
+      },
+      "priceByArea": 25.0,
+      "priceDropValue": 350.0,
+      "priceDropPercentage": 11.0,
+      "dropDate": 1793922515000,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 120.0,
+      "rooms": 3,
+      "bathrooms": 3,
+      "floor": "2",
+      "exterior": null,
+      "hasLift": false,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": false,
+        "hasAirConditioning": true,
+        "hasBoxRoom": true,
+        "hasGarden": false
+      },
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Piso T3 en Santa Marta - Campo de Santana, Santo António",
+      "province": "Lisboa",
+      "municipality": "Santo António",
+      "district": "Santa Marta - Campo de Santana",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-066-66-04",
+      "latitude": 38.7199254,
+      "longitude": -9.1446646,
+      "showAddress": false,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Piso T3 en Santa Marta - Campo de Santana, Santo António",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6Ojd3rad7X3d_f3DHoGCwx6o8j1m6jL?Expires=1796244924&Signature=MEQCIFJQeYJvUJR57FAujo9cf3BuuxAv7N~0x~6y5bA-MHaZAiARCDTFm5j7Bj8EYAC7E9qWBEwh1pO-3wc8zZGdFLNvjw__&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "terrace",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": null,
+        "contactName": "Imummu",
+        "userType": "private",
+        "agencyLogo": null,
+        "contactMethod": "all",
+        "micrositeShortName": null,
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "963740382",
+          "formattedPhone": "963 74 03 82",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351963740382",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": true,
+        "needLoginForPhone": true
+      },
+      "hasVideo": false,
+      "hasPlan": true,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [
+        {
+          "name": "seasonalRental",
+          "text": "Alquiler de temporada"
+        }
+      ],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517271",
+      "url": "https://www.idealista.pt/imovel/35517271/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd_e1d9qAd3oMd_f3PnqAJSUMJcj1m6jL?Expires=1796244924&Signature=MEUCIQDYuIiCPJgsOw-3HMo-KGyq9cEckcafyY5zq5yCOgbHUQIgXRtWrQzWeqN-3FCZiZCwB-a2pbn~oQRaREcpXio0Ovg_&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": null,
+      "numPhotos": 29,
+      "price": 750.0,
+      "priceInfo": {
+        "price": {
+          "amount": 750.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 11.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 70.0,
+      "rooms": 2,
+      "bathrooms": 1,
+      "floor": "1",
+      "exterior": null,
+      "hasLift": false,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": true,
+        "hasAirConditioning": false,
+        "hasBoxRoom": false,
+        "hasGarden": false
+      },
+      "parkingSpace": null,
+      "address": "Piso T2 en Beato",
+      "province": "Lisboa",
+      "municipality": "Beato",
+      "district": null,
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-007-07",
+      "latitude": 38.7369712,
+      "longitude": -9.1234128,
+      "showAddress": false,
+      "description": "PARA PAREJA SON 100 EUROS MÁS (850 €). SOLO DISPONIBLE POR 1 MES (13 diciembre - 15 enero) alquiler por 1 mes en Metro Olaias (a 10 min a pie de plaza Paiva Couceiro): del 13 de diciembre al 15 de enero. La casa tiene mucha luz, con sol directo en todas las habitaciones, un dormitorio es cuarto de estudio/trabajo, el otro es dormitorio. Además de los dos dormitorios, tiene una sala con sofá. En el tercer piso del edificio hay una terraza compartida para tender la ropa y convivir (aparece en las fotografías) con vistas al Tajo. Las interesadas escriban algo sobre ustedes por mensaje y me pondré en contacto con ustedes. El precio incluye todos los gastos (Wi-Fi y agua) menos la electricidad. Pediré el pago de 100 euros extra al inicio para pagar la electricidad, y luego se devolverá la diferencia si es menos. Además de calefactores individuales eléctricos en cada habitación, tengo una estufa de gas. Si están interesados, el gas de la bombona también se paga aparte. ¡Gracias!",
+      "suggestedTexts": {
+        "title": "Piso T2 en Beato",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd_e1d9qAd3oMd_f3PnqAJSUMJcj1m6jL?Expires=1796244924&Signature=MEYCIQD~0i3aB9qkkTpQm8WiFc2xeYNtu~NVIakQdEsu2XLymAIhANprgfonVo0ymo-Pa~-a5AN1Whpk9L0UzdXBD9K~CH~S&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "bedroom",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": null,
+        "contactName": "Marta",
+        "userType": "private",
+        "agencyLogo": null,
+        "contactMethod": "email",
+        "micrositeShortName": null,
+        "totalAds": 0,
+        "phone1": null,
+        "phone2": null,
+        "needLoginForContact": true,
+        "needLoginForPhone": true
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [
+        {
+          "name": "seasonalRental",
+          "text": "Alquiler de temporada"
+        }
+      ],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796148489000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517240",
+      "url": "https://www.idealista.pt/imovel/35517240/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwaod3q1dx56d_f3Pno-gAs-DMj1m6jL?Expires=1796244924&Signature=MEUCIQCzdEYv93VyPPgSkrO0pnINR~bIC5ZK0BUHGk0rdU4LdgIgNBjdEjoKnWv0GRufU30Eb3y2IuX825Q9M0iwKS9txUw_&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "122171006-462",
+      "numPhotos": 27,
+      "price": 1800.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1800.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 18.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 98.0,
+      "rooms": 2,
+      "bathrooms": 2,
+      "floor": "2",
+      "exterior": null,
+      "hasLift": true,
+      "features": {
+        "hasSwimmingPool": null,
+        "hasTerrace": null,
+        "hasAirConditioning": true,
+        "hasBoxRoom": true,
+        "hasGarden": null
+      },
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Piso T2 en Avenida Ulisses, Expo Central, Parque das Nações",
+      "province": "Lisboa",
+      "municipality": "Parque das Nações",
+      "district": "Expo Central",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-062-62-03",
+      "latitude": 38.7629989,
+      "longitude": -9.0970914,
+      "showAddress": false,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Piso T2 en Avenida Ulisses, Expo Central, Parque das Nações",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwaod3q1dx56d_f3Pno-gAs-DMj1m6jL?Expires=1796244924&Signature=MEQCIBDbYY5jAw6~xMS1j2ZlqMzx~eKbyzdvmBSPL7duUfveAiAGHwuKr0fDcX55--pxqZhtT3MmlPrawk-OCvNvY9PgHg__&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "livingRoom",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "RE/MAX MAIS",
+        "contactName": "RE/MAX",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.pt/c7/f0/4c/remaxmais.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "remaxmais",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218763862",
+          "formattedPhone": "218 76 38 62",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218763862",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796148197000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517207",
+      "url": "https://www.idealista.pt/imovel/35517207/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84Md9oIdz4ld_f3Pno-gCWAo8j1m6jL?Expires=1796244924&Signature=MEQCIGp~FMkXYGOufRWWIf-5HQszqg6yHKrPLdWzDW~c7uFCAiAU8G~ZPlOv1SCrRPF83muE3UEuUgeB-dwznuEnYtk93A__&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "120511501-539",
+      "numPhotos": 16,
+      "price": 1250.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1250.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 16.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 77.0,
+      "rooms": 1,
+      "bathrooms": 2,
+      "floor": "2",
+      "exterior": null,
+      "hasLift": false,
+      "features": null,
+      "parkingSpace": null,
+      "address": "Piso T1 en Largo do Rato, Amoreiras - Rato, Santo António",
+      "province": "Lisboa",
+      "municipality": "Santo António",
+      "district": "Amoreiras - Rato",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-066-66-02",
+      "latitude": 38.7201113,
+      "longitude": -9.1561364,
+      "showAddress": false,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Piso T1 en Largo do Rato, Amoreiras - Rato, Santo António",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84Md9oIdz4ld_f3Pno-gCWAo8j1m6jL?Expires=1796244924&Signature=MEUCIQCFGUwCclPVVcuI6ewAdVmqXknTdaFtb4T2ApsUNoMNJAIgfgrSfQ4tZpviY~~ql6zXPrjlpxyu~STmUnD1lEMnr4E_&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "room",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "RE/MAX G4 Ocidental",
+        "contactName": "RE/MAX G4 Ocidental",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.pt/ac/92/95/remax-g4ocidental.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "remax-g4ocidental",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218740480",
+          "formattedPhone": "218 74 04 80",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218740480",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796148086000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517182",
+      "url": "https://www.idealista.pt/imovel/35517182/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwgedwv3dx61d_f3Pno-CwuABsj1m6jL?Expires=1796244924&Signature=MEYCIQC~vaUUAdrnvglm0PpDsQKgtjAL7cCxVLzg9CUH2ONurAIhAI7joYV5lBw-UaCTiWrw1SD5SVVp3Hx9pBfXw1XyheA1&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": null,
+      "numPhotos": 40,
+      "price": 2090.0,
+      "priceInfo": {
+        "price": {
+          "amount": 2090.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": {
+            "formerPrice": 2320.0,
+            "priceDropValue": 230.0,
+            "priceDropPercentage": 10.0
+          }
+        }
+      },
+      "priceByArea": 11.0,
+      "priceDropValue": 230.0,
+      "priceDropPercentage": 10.0,
+      "dropDate": 1796154895000,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 196.0,
+      "rooms": 2,
+      "bathrooms": 3,
+      "floor": "1",
+      "exterior": null,
+      "hasLift": true,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": true,
+        "hasAirConditioning": true,
+        "hasBoxRoom": true,
+        "hasGarden": false
+      },
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Piso T2 en Rua dos Fanqueiros, 156, Baixa, Santa Maria Maior",
+      "province": "Lisboa",
+      "municipality": "Santa Maria Maior",
+      "district": "Baixa",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-065-65-02",
+      "latitude": 38.7111378,
+      "longitude": -9.1360153,
+      "showAddress": true,
+      "description": "Este elegante apartamento deluxe de dos dormitorios tiene todo lo que pueda necesitar para una estancia cómoda y agradable. Espere muebles a medida y hechos a mano, además de obras de arte llamativas, que combinan elementos contemporáneos y tradicionales portugueses. Sala de Estar El lugar perfecto para relajarse y desconectar, con un cómodo sofá cama y asientos, muebles elegantes y obras de arte producidas localmente. Descubra nuestras listas de reproducción para crear la atmósfera ideal mientras se relaja en un ambiente tranquilo, con iluminación ajustable y regulable. La mesa de comedor, con capacidad para hasta seis personas, es perfecta para disfrutar de una comida juntos antes de explorar todas las maravillas de Lisboa. Manténgase conectado con Wi-Fi de alta velocidad gratuito. Cocina Con un diseño de concepto abierto, esta cocina totalmente equipada tiene todo lo que necesita para preparar sus comidas favoritas o aventurarse en la elaboración de un plato tradicional portugués, como Arroz de Pato o Pataniscas de Bacalhau. Dormitorio Nuestros hermosos dormitorios tienen ventanas insonorizadas, luces regulables, una cama de matrimonio queen-size y ropa de cama de alta calidad, garantizando que disfrute de una noche de sueño reparador. Para aquellos a los que les gusta mantenerse activos, disponemos de una esterilla de yoga para una sesión de estiramientos o sus posturas favoritas. Cuarto de Baño Encontrará todo lo que necesita para sentirse refrescado y rejuvenecido. Los espaciosos cuartos de baño tienen una ducha a ras de suelo, un gran espejo y amplio espacio de almacenamiento para sus pertenencias. Mímese con una colección exclusiva de productos de Oliofora, 100% naturales y elaborados artesanalmente en Portugal; la forma perfecta de relajarse después de un día de exploración por la ciudad.",
+      "suggestedTexts": {
+        "title": "Piso T2 en Rua dos Fanqueiros, 156, Baixa, Santa Maria Maior",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwgedwv3dx61d_f3Pno-CwuABsj1m6jL?Expires=1796244924&Signature=MEQCIGCgEiaUp9tesQC~QxAp7ymP-WUMvWMDk8GLtg3nzg4-AiBJi9e5oSetAV8ujewNxVDjOGKisKWoFGqdAXnRBhfUMg__&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "livingRoom",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": null,
+        "contactName": "Rui Manuel",
+        "userType": "private",
+        "agencyLogo": null,
+        "contactMethod": "all",
+        "micrositeShortName": null,
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "910386190",
+          "formattedPhone": "910 38 61 90",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351910386190",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": true,
+        "needLoginForPhone": true
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796146208000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35516966",
+      "url": "https://www.idealista.pt/imovel/35516966/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwwld6Obd6gLd_f3Pno-JQglCMj1m6jL?Expires=1796244924&Signature=MEYCIQDIiVK76bQqwQ~3cyfnz4OscShghaRaXFjZPFBfJPpwVQIhAJpA1DcjSxMdY8BvmpHnUXf8P5OrgdZHLnvYHvKSFxCQ&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "124021268-27",
+      "numPhotos": 17,
+      "price": 11000.0,
+      "priceInfo": {
+        "price": {
+          "amount": 11000.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 48.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 231.0,
+      "rooms": 3,
+      "bathrooms": 3,
+      "floor": "1",
+      "exterior": null,
+      "hasLift": true,
+      "features": null,
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Piso T3 en Calçada da Patriarcal, Príncipe Real, Santo António",
+      "province": "Lisboa",
+      "municipality": "Santo António",
+      "district": "Príncipe Real",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-066-66-01",
+      "latitude": 38.7153698,
+      "longitude": -9.1470358,
+      "showAddress": false,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Piso T3 en Calçada da Patriarcal, Príncipe Real, Santo António",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwwld6Obd6gLd_f3Pno-JQglCMj1m6jL?Expires=1796244924&Signature=MEQCIHbx4bJoPXpD3oGQJENbzGh5vqod0g5QLgdco5dQd7FsAiBeII4Et86KCYcijouS47dwLcL~dOKJIHevrwjgyGLWhA__&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "livingRoom",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "RE/MAX Collection Siimgroup",
+        "contactName": "RE/MAX",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.pt/fa/04/8c/remax-collection-siimgroup.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "remax-collection-siimgroup",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218772465",
+          "formattedPhone": "218 77 24 65",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218772465",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [
+        {
+          "name": "luxuryType",
+          "text": "Lujo"
+        }
+      ],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796145203000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517006",
+      "url": "https://www.idealista.pt/imovel/35517006/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdz4Id4DOdz6od_f3Pno-BiU-CMj1m6jL?Expires=1796244924&Signature=MEQCID5lAxXTfLq5y-hduuRxunQVoxUBjMFBckZuH8INkasXAiAB-ASJTl0ckmOJyfu7Syp-ncnsnZW9PkoxjS60ONJ1JQ__&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "123751633-21",
+      "numPhotos": 15,
+      "price": 1490.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1490.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 29.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 51.0,
+      "rooms": 1,
+      "bathrooms": 1,
+      "floor": "3",
+      "exterior": null,
+      "hasLift": true,
+      "features": null,
+      "parkingSpace": null,
+      "address": "Piso T1 en Avenida Padre Manuel da Nóbrega, Centro, Areeiro",
+      "province": "Lisboa",
+      "municipality": "Areeiro",
+      "district": "Centro",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-055-55-03",
+      "latitude": 38.7435572,
+      "longitude": -9.1335251,
+      "showAddress": false,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Piso T1 en Avenida Padre Manuel da Nóbrega, Centro, Areeiro",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdz4Id4DOdz6od_f3Pno-BiU-CMj1m6jL?Expires=1796244924&Signature=MEUCIBTD1uMdKnCUH5mLOoMZ-qm3qkL6~toCUx9IzSXTyykeAiEA2NpkN9Q-ESpNsgKf0q8NMWmIB-MU3VQ6DPdZBnW2NmM_&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "room",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "RE/MAX Prestige",
+        "contactName": "RE/MAX Prestige",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.pt/c0/d2/e6/remax-prestige.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "remax-prestige",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218744502",
+          "formattedPhone": "218 74 45 02",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218744502",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796141002000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517032",
+      "url": "https://www.idealista.pt/imovel/35517032/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwgldws-dyUGd_f3Pno-JYAGJcj1m6jL?Expires=1796244924&Signature=MEYCIQDre85dHKXhvTwZyguq5ewSYykT3iP9bW6~o7Tfn5XISQIhAKINaM9A-k7wEjX4zGxIe6x0lNPYYcyhMmoYKmKfq6JQ&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "120181314-204",
+      "numPhotos": 36,
+      "price": 2350.0,
+      "priceInfo": {
+        "price": {
+          "amount": 2350.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 12.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 195.0,
+      "rooms": 3,
+      "bathrooms": 3,
+      "floor": "5",
+      "exterior": null,
+      "hasLift": true,
+      "features": {
+        "hasSwimmingPool": true,
+        "hasTerrace": null,
+        "hasAirConditioning": true,
+        "hasBoxRoom": true,
+        "hasGarden": true
+      },
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Piso T3 en Rua Mariana Vilar, Centro Histórico - Quinta da Luz, Carnide",
+      "province": "Lisboa",
+      "municipality": "Carnide",
+      "district": "Centro Histórico - Quinta da Luz",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-011-11-02",
+      "latitude": 38.7629072,
+      "longitude": -9.1876898,
+      "showAddress": false,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Piso T3 en Rua Mariana Vilar, Centro Histórico - Quinta da Luz, Carnide",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwgldws-dyUGd_f3Pno-JYAGJcj1m6jL?Expires=1796244924&Signature=MEMCH2C56db71-tcjtamSKfX73rxZUd-zKIsbJ0CTYPtiDsCICwBR7LYgflkSvwDrWe3aYrzQf-f8NfFSu-SLyt4hu45&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "swimmingPool",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "RE/MAX Telheiras",
+        "contactName": "remax",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.pt/7e/8b/ca/telheiras.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "telheiras",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218763674",
+          "formattedPhone": "218 76 36 74",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218763674",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": true,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796140971000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517031",
+      "url": "https://www.idealista.pt/imovel/35517031/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwY-d3oedz56d_f3Pno-JQsMesj1m6jL?Expires=1796244924&Signature=MEQCIAbQ1jVIV4S4NONcuoukf9XcPDs7dH33suzdqAL4V~~TAiAZpA-JUI2kJUu4-e3hLDZmatEPlX0G38gH-1Pu167cew__&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "121961941-17",
+      "numPhotos": 27,
+      "price": 1800.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1800.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 22.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 82.0,
+      "rooms": 2,
+      "bathrooms": 1,
+      "floor": "5",
+      "exterior": null,
+      "hasLift": true,
+      "features": null,
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Piso T2 en Rua Saraiva de Carvalho, Centro, Campo de Ourique",
+      "province": "Lisboa",
+      "municipality": "Campo de Ourique",
+      "district": "Centro",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-059-59-02",
+      "latitude": 38.7126207,
+      "longitude": -9.1690471,
+      "showAddress": false,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Piso T2 en Rua Saraiva de Carvalho, Centro, Campo de Ourique",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwY-d3oedz56d_f3Pno-JQsMesj1m6jL?Expires=1796244924&Signature=MEYCIQC5B9hnhsHmK-1WzAV6rqGxLONrgRD~RCYpSlefXphfwwIhALlFtmoNpASbs4cf05qcDpQ6zhTbH2YOs9mamYPNG9dk&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "unknown",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "RE/MAX Vantagem Central",
+        "contactName": "Vantagem Central",
+        "userType": "professional",
+        "agencyLogo": null,
+        "contactMethod": "all",
+        "micrositeShortName": "remax-vantagem-central",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218772131",
+          "formattedPhone": "218 77 21 31",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218772131",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796140969000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35516968",
+      "url": "https://www.idealista.pt/imovel/35516968/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3r3dwyjd6ibd_f3Pno-BgYGBsj1m6jL?Expires=1796244924&Signature=MEYCIQDZhDWxtvuEZ95rxFLJX8WXHAOsKGYqT00ICWxkuSn2jwIhAMkJFkRJMK3O8DtJuLztpLN6yrkEgpgAN809elTi0IHA&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "124021268-28",
+      "numPhotos": 14,
+      "price": 3950.0,
+      "priceInfo": {
+        "price": {
+          "amount": 3950.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 59.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 67.0,
+      "rooms": 1,
+      "bathrooms": 2,
+      "floor": "2",
+      "exterior": null,
+      "hasLift": true,
+      "features": null,
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Piso T1 en Rua da Alegria, Príncipe Real, Santo António",
+      "province": "Lisboa",
+      "municipality": "Santo António",
+      "district": "Príncipe Real",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-066-66-01",
+      "latitude": 38.7184614,
+      "longitude": -9.1450191,
+      "showAddress": false,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Piso T1 en Rua da Alegria, Príncipe Real, Santo António",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3r3dwyjd6ibd_f3Pno-BgYGBsj1m6jL?Expires=1796244924&Signature=MEUCIQCLwfaEFiPrBRGFulrobMRl6-e2wYHj4ibolRailXdHhQIgEucT16Ru9CFJsOBNunwWTyaWOPB4TP2Ml6-dRLueU38_&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "livingRoom",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "RE/MAX Collection Siimgroup",
+        "contactName": "RE/MAX",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.pt/fa/04/8c/remax-collection-siimgroup.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "remax-collection-siimgroup",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218772465",
+          "formattedPhone": "218 77 24 65",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218772465",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [
+        {
+          "name": "luxuryType",
+          "text": "Lujo"
+        }
+      ],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796140966000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517029",
+      "url": "https://www.idealista.pt/imovel/35517029/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdz4Gd_cId7Wbd_f3Pno-JaP3C8j1m6jL?Expires=1796244924&Signature=MEYCIQCMjRc~IrM3NWHurQBugWTBrhGZAT73aXa~UlKiwtn0hgIhALtHq6KHBZWMR9CLprpuyGPP~GXmXWDdOdSpOSbdH-kh&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "124021268-32",
+      "numPhotos": 6,
+      "price": 7500.0,
+      "priceInfo": {
+        "price": {
+          "amount": 7500.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 39.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "chalet",
+      "detailedType": {
+        "typology": "chalet",
+        "subTypology": "independantHouse"
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 190.0,
+      "rooms": 2,
+      "bathrooms": 3,
+      "floor": null,
+      "exterior": null,
+      "hasLift": null,
+      "features": null,
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Casa o chalet independiente en Calçada da Patriarcal, Príncipe Real, Santo António",
+      "province": "Lisboa",
+      "municipality": "Santo António",
+      "district": "Príncipe Real",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-066-66-01",
+      "latitude": 38.7163556,
+      "longitude": -9.146085,
+      "showAddress": false,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Casa o chalet independiente en Calçada da Patriarcal, Príncipe Real, Santo António",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdz4Gd_cId7Wbd_f3Pno-JaP3C8j1m6jL?Expires=1796244924&Signature=MEUCIQCIwi64PGW9cnGvCDHsuvPHSEE7WLVRGETZ5cRdA5LkOgIgF4LEWON65c8HmuDxXrBBR~PfIUDRPZlo9glM9fQ6gvg_&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "views",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "RE/MAX Collection Siimgroup",
+        "contactName": "RE/MAX",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.pt/fa/04/8c/remax-collection-siimgroup.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "remax-collection-siimgroup",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218772465",
+          "formattedPhone": "218 77 24 65",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218772465",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [
+        {
+          "name": "luxuryType",
+          "text": "Lujo"
+        }
+      ],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796140951000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35516993",
+      "url": "https://www.idealista.pt/imovel/35516993/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6Ojd5sedwuod_f3Pno-JQgIesj1m6jL?Expires=1796244924&Signature=MEUCIBDy7~r-O9gWHWHLZ1hciZHRpD38xCJRhvqTZUGtJqzfAiEAilwsj~wJAlArNpCgnOWSyhl4k4nbkqCGcSy51~Mozt8_&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "124021268-31",
+      "numPhotos": 11,
+      "price": 4800.0,
+      "priceInfo": {
+        "price": {
+          "amount": 4800.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 48.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "chalet",
+      "detailedType": {
+        "typology": "chalet",
+        "subTypology": "independantHouse"
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 99.0,
+      "rooms": 1,
+      "bathrooms": 1,
+      "floor": null,
+      "exterior": null,
+      "hasLift": null,
+      "features": null,
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Casa o chalet independiente en Calçada da Patriarcal, Príncipe Real, Santo António",
+      "province": "Lisboa",
+      "municipality": "Santo António",
+      "district": "Príncipe Real",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-066-66-01",
+      "latitude": 38.7176134,
+      "longitude": -9.1492571,
+      "showAddress": false,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Casa o chalet independiente en Calçada da Patriarcal, Príncipe Real, Santo António",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6Ojd5sedwuod_f3Pno-JQgIesj1m6jL?Expires=1796244924&Signature=MEUCIBh1G-hxYGyufeZZ3g~yoz0WU9a6NCCFELfT20nAYxCIAiEA4BPa7OcO98DQRRdNLkZ1e5fNe~aY-6Sliq-c6rBeVvM_&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "livingRoom",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "RE/MAX Collection Siimgroup",
+        "contactName": "RE/MAX",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.pt/fa/04/8c/remax-collection-siimgroup.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "remax-collection-siimgroup",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218772465",
+          "formattedPhone": "218 77 24 65",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218772465",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [
+        {
+          "name": "luxuryType",
+          "text": "Lujo"
+        }
+      ],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796140929000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35517002",
+      "url": "https://www.idealista.pt/imovel/35517002/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6MGdz4edwvad_f3Pno-JQh6Bsj1m6jL?Expires=1796244924&Signature=MEYCIQCFnoL2RB~2YhdsL0J-T8WnL8vGuBS0f5Tltup~dqWk1wIhAMYgVyRbLh~l~8u7A9vEiWiHMYV7jpaJFiURJWNln9K1&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "124021268-30",
+      "numPhotos": 15,
+      "price": 5800.0,
+      "priceInfo": {
+        "price": {
+          "amount": 5800.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 43.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "chalet",
+      "detailedType": {
+        "typology": "chalet",
+        "subTypology": "independantHouse"
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 135.0,
+      "rooms": 2,
+      "bathrooms": 3,
+      "floor": null,
+      "exterior": null,
+      "hasLift": null,
+      "features": null,
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Casa o chalet independiente en Calçada da Patriarcal, Príncipe Real, Santo António",
+      "province": "Lisboa",
+      "municipality": "Santo António",
+      "district": "Príncipe Real",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-066-66-01",
+      "latitude": 38.7155683,
+      "longitude": -9.1489654,
+      "showAddress": false,
+      "description": null,
+      "suggestedTexts": {
+        "title": "Casa o chalet independiente en Calçada da Patriarcal, Príncipe Real, Santo António",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6MGdz4edwvad_f3Pno-JQh6Bsj1m6jL?Expires=1796244924&Signature=MEQCID1mUBPv6KKISMENTp0kNrq9iastmh9AxvSblST9Sj2AAiBxrsZsA5XFNqa5vmBm~QvL~H6vfMU-b65hqwDSBHk5eQ__&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "livingRoom",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "RE/MAX Collection Siimgroup",
+        "contactName": "RE/MAX",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.pt/fa/04/8c/remax-collection-siimgroup.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "remax-collection-siimgroup",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218772465",
+          "formattedPhone": "218 77 24 65",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218772465",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": false,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [
+        {
+          "name": "luxuryType",
+          "text": "Lujo"
+        }
+      ],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796140915000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "35516991",
+      "url": "https://www.idealista.pt/imovel/35516991/",
+      "thumbnail": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdyULd6POd6P3d_f3PnoLgD4Io8j1m6jL?Expires=1796244924&Signature=MEUCIHw1sjYJUGtbEsxH2Z53-KSu19u8TUNwcSIexwLiUy6SAiEAyDZ~2qf5bOg0slJlgid4D66XlocaPLzNAxKERyA6Qak_&Key-Pair-Id=K1LQZLVUB8AUIN",
+      "externalReference": "K1518 ",
+      "numPhotos": 15,
+      "price": 1700.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1700.0,
+          "currencySuffix": "€/mes",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 14.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "rent",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 125.0,
+      "rooms": 3,
+      "bathrooms": 2,
+      "floor": "3",
+      "exterior": null,
+      "hasLift": false,
+      "features": {
+        "hasSwimmingPool": null,
+        "hasTerrace": null,
+        "hasAirConditioning": false,
+        "hasBoxRoom": null,
+        "hasGarden": true
+      },
+      "parkingSpace": null,
+      "address": "Piso T3 en Rua Actor Isidoro, 12, Bairro dos Actores, Areeiro",
+      "province": "Lisboa",
+      "municipality": "Areeiro",
+      "district": "Bairro dos Actores",
+      "neighborhood": null,
+      "country": "pt",
+      "locationId": "0-EU-PT-11-06-055-55-04",
+      "latitude": 38.7388384,
+      "longitude": -9.1318013,
+      "showAddress": true,
+      "description": "EMBAIXADA DA CASA | Presenta un apartamento reformado de 3 dormitorios en el Barrio de los Actores. Ubicado en un edificio muy bien conservado en el tradicional y céntrico Barrio de los Actores, se beneficia de la cercanía a tiendas y cafeterías. En un ambiente tranquilo y seguro, ideal para familias, la zona cuenta con excelentes conexiones de transporte. El apartamento dispone de salón, 3 dormitorios, una pequeña habitación con ventana que puede utilizarse como despacho o trastero, varias zonas de almacenamiento/despensa y 2 baños completos. Se trata de un apartamento en la 3ª planta sin ascensor, recientemente reformado, con ventanas nuevas, así como baños y cocina nuevos. La cocina está equipada con electrodomésticos nuevos. El agua caliente se calienta mediante caldera eléctrica. Venga a descubrir un apartamento con encanto que le permitirá vivir Lisboa al máximo.",
+      "suggestedTexts": {
+        "title": "Piso T3 en Rua Actor Isidoro, 12, Bairro dos Actores, Areeiro",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.pt/s/v1/yLv6QcFavuQ-ndqtd3fIzjn3dwgl4inLwTLLMiVSd6Ml4khBqGDIaJvI4s5m5JvBdyULd6POd6P3d_f3PnoLgD4Io8j1m6jL?Expires=1796244924&Signature=MEYCIQCJMmpX5WEThhVLXMX7zE8TMBE0PKJnSdIOXbZZO8HSeQIhAP41t04zH5iJKKbh-Bc9Lh21N4NJHm6XdfqY24L9Xp1H&Key-Pair-Id=K1LQZLVUB8AUIN",
+            "tag": "kitchen",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://st3v.idealista.pt/4b/49/dc/338279845.mp4",
+            "thumbnail": "https://st3v.idealista.pt/4b/49/dc/d_0_338279845.jpg",
+            "multimediaId": 338279845,
+            "hasExternalVideoPlayer": false,
+            "isProfessionalVideo": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null
+          }
+        ],
+        "virtual3DTours": [],
+        "hasMultimediasMadeByIdealista": null
+      },
+      "contactInfo": {
+        "commercialName": "Embaixada da Casa",
+        "contactName": "Embaixada da Casa",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.pt/4b/9f/49/embaixada-da-casa.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "embaixada-da-casa",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "218763295",
+          "formattedPhone": "218 76 32 95",
+          "prefix": "351",
+          "phoneNumberForMobileDialing": "+351218763295",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": true,
+      "hasPlan": false,
+      "has3DTour": false,
+      "has360": false,
+      "hasStaging": false,
+      "labels": [],
+      "highlight": null,
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": false,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "firstActivationDate": 1796140165000,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    }
+  ],
+  "total": 5658,
+  "totalPages": 283,
+  "actualPage": 1,
+  "itemsPerPage": 20,
+  "summary": [
+    "Alquilar casas y pisos en Lisboa",
+    "Todos los precios",
+    "Todos los tamaños"
+  ],
+  "market": "pt",
+  "numPaginations": 0,
+  "filter": {
+    "locationName": "Lisboa"
+  },
+  "alertName": "Viviendas en Lisboa",
+  "totalAppliedFilters": 0,
+  "searchTitle": "Lisboa",
+  "lowerRangePosition": 0,
+  "upperRangePosition": 20,
+  "paginable": true
+}

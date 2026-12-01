@@ -1,0 +1,126 @@
+{
+  "locations": [
+    {
+      "name": "Madrid, Madrid",
+      "locationId": "0-EU-ES-28-07-001-079",
+      "type": "location",
+      "subType": null,
+      "subTypeText": "Municipio",
+      "zoiId": null,
+      "suggestedLocationId": 28643,
+      "total": 20124,
+      "divisible": true,
+      "icon": null
+    },
+    {
+      "name": "Madrid",
+      "locationId": "0-EU-ES-28",
+      "type": "location",
+      "subType": null,
+      "subTypeText": "Provincia",
+      "zoiId": null,
+      "suggestedLocationId": 30090,
+      "total": 34321,
+      "divisible": true,
+      "icon": null
+    },
+    {
+      "name": "Las Rozas de Madrid, Madrid",
+      "locationId": "0-EU-ES-28-02-005-127",
+      "type": "location",
+      "subType": null,
+      "subTypeText": "Municipio",
+      "zoiId": null,
+      "suggestedLocationId": 24770,
+      "total": 570,
+      "divisible": true,
+      "icon": null
+    },
+    {
+      "name": "Humanes de Madrid, Madrid",
+      "locationId": "0-EU-ES-28-04-008-073",
+      "type": "location",
+      "subType": null,
+      "subTypeText": "Municipio",
+      "zoiId": null,
+      "suggestedLocationId": 24773,
+      "total": 69,
+      "divisible": false,
+      "icon": null
+    },
+    {
+      "name": "Zona Avda. de Madrid, Logroño",
+      "locationId": "0-EU-ES-26-01-001-089-13",
+      "type": "location",
+      "subType": null,
+      "subTypeText": "Distrito",
+      "zoiId": null,
+      "suggestedLocationId": 294678,
+      "total": 52,
+      "divisible": false,
+      "icon": null
+    },
+    {
+      "name": "Avda de Madrid - Pº de la Estación, Jaén",
+      "locationId": "0-EU-ES-23-07-001-050-05",
+      "type": "location",
+      "subType": null,
+      "subTypeText": "Distrito",
+      "zoiId": null,
+      "suggestedLocationId": 33233,
+      "total": 23,
+      "divisible": false,
+      "icon": null
+    },
+    {
+      "name": "Madridejos, Toledo",
+      "locationId": "0-EU-ES-45-08-001-087",
+      "type": "location",
+      "subType": null,
+      "subTypeText": "Municipio",
+      "zoiId": null,
+      "suggestedLocationId": 29749,
+      "total": 37,
+      "divisible": false,
+      "icon": null
+    },
+    {
+      "name": "Madridanos, Zamora",
+      "locationId": "0-EU-ES-49-02-001-103",
+      "type": "location",
+      "subType": null,
+      "subTypeText": "Municipio",
+      "zoiId": null,
+      "suggestedLocationId": 25050,
+      "total": 2,
+      "divisible": false,
+      "icon": null
+    },
+    {
+      "name": "Rivas-Vaciamadrid, Madrid",
+      "locationId": "0-EU-ES-28-05-001-123",
+      "type": "location",
+      "subType": null,
+      "subTypeText": "Municipio",
+      "zoiId": null,
+      "suggestedLocationId": 24837,
+      "total": 227,
+      "divisible": true,
+      "icon": null
+    },
+    {
+      "name": "Miramadrid, Paracuellos de Jarama",
+      "locationId": "0-EU-ES-28-01-016-104-04",
+      "type": "location",
+      "subType": null,
+      "subTypeText": "Distrito",
+      "zoiId": null,
+      "suggestedLocationId": 31714,
+      "total": 29,
+      "divisible": false,
+      "icon": null
+    }
+  ],
+  "total": 10,
+  "market": "es"
+}

@@ -1,0 +1,28 @@
+{
+  "markets": [
+    {
+      "code": "es",
+      "domain": "www.idealista.com",
+      "country_code": "ES",
+      "locale": "es",
+      "currency": "EUR",
+      "name": "Spain"
+    },
+    {
+      "code": "it",
+      "domain": "www.idealista.it",
+      "country_code": "IT",
+      "locale": "it",
+      "currency": "EUR",
+      "name": "Italy"
+    },
+    {
+      "code": "pt",
+      "domain": "www.idealista.pt",
+      "country_code": "PT",
+      "locale": "pt",
+      "currency": "EUR",
+      "name": "Portugal"
+    }
+  ]
+}

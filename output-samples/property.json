@@ -1,0 +1,580 @@
+{
+  "property": {
+    "promotionProperties": [],
+    "adid": 110413083,
+    "propertyCode": "110413083",
+    "url": null,
+    "detailWebLink": "https://www.idealista.com/inmueble/110413083/?utm_medium=socialmedia&utm_campaign=private_sendadtofriend&utm_source=notifications",
+    "link": null,
+    "price": 1050000.0,
+    "priceInfo": {
+      "amount": 1050000.0,
+      "currencySuffix": "€",
+      "priceDropInfo": null
+    },
+    "operation": "sale",
+    "propertyType": "homes",
+    "extendedPropertyType": "flat",
+    "homeType": "flat",
+    "detailedType": {
+      "typology": "flat",
+      "subTypology": null
+    },
+    "state": "active",
+    "propertyComment": "Exclusiva vivienda reformada a estrenar con terraza en el corazón de Prosperidad\nPresentamos esta espectacular vivienda situada en Avenida de América, en el distrito de Chamartín, una de las zonas mejor comunicadas y con mayor demanda de Madrid. El inmueble se encuentra actualmente en proceso de reforma integral y se entregará completamente nuevo, listo para entrar a vivir.\n\nLa vivienda dispone de un amplio salón-comedor con salida a una terraza soleada, tres dormitorios luminosos, un vestidor independiente, dos baños completos de diseño y un aseo de cortesía. La cocina es independiente y se entrega totalmente renovada. Además, la propiedad incluye una plaza de parking y un trastero independiente.\n\nEntre sus principales puntos fuertes destacan la reforma a estrenar con altos estándares de calidad y su orientación sur, que garantiza una excelente entrada de luz natural durante todo el día. La finca se encuentra en buen estado de conservación y cuenta con ascensor. \n\nSe trata de una excelente oportunidad llave en mano en Chamartín: una vivienda amplia, exterior y muy luminosa, completamente renovada y con inmejorables conexiones, ideal para quienes desean estrenar piso en una de las zonas más consolidadas de Madrid sin asumir obras ni tiempos de espera.\n\nLas imágenes mostradas corresponden a renders del proyecto y el resultado final puede variar.\nSu ubicación es especialmente estratégica, junto al intercambiador de Avenida de América, con acceso inmediato a la M-30 y la A-2, y rodeada de colegios, comercios, servicios sanitarios y una variada oferta gastronómica.\n\nUbicado en la prestigiosa zona de Prosperidad en Chamartín, Madrid, este exclusivo inmueble ofrece un estilo de vida de lujo en una de las áreas más codiciadas de la capital española. Chamartín es ideal para aquellos que buscan una combinación de modernidad y tradición, con fácil acceso a las mejores experiencias culturales y gastronómicas que Madrid tiene para ofrecer.\n\nChamartín destaca por su ambiente tranquilo y sofisticado, ofreciendo un refugio sereno dentro del dinamismo de Madrid. Vivir aquí significa disfrutar de lo mejor de ambos mundos: la tranquilidad de un barrio residencial con la vibrante vida de la ciudad a un paso. Este enclave es una invitación a descubrir un estilo de vida sin igual, donde cada día se convierte en una experiencia única.",
+    "suggestedTexts": {
+      "title": "Flat / apartment for sale in Calle del Corazón de María",
+      "subtitle": null
+    },
+    "translatedTexts": {
+      "characteristicsDescriptions": [
+        {
+          "key": "advertiserPreferences",
+          "title": "The advertiser considers it appropriate for",
+          "detailFeatures": [
+            {
+              "key": "handicapAdapted",
+              "phrase": "People with reduced mobility (Access and property adapted)",
+              "icon": {
+                "active": true
+              }
+            }
+          ]
+        },
+        {
+          "key": "features",
+          "title": "Features",
+          "detailFeatures": [
+            {
+              "phrase": "164 m² constructed, 144 m² useable"
+            },
+            {
+              "phrase": "3 bedrooms"
+            },
+            {
+              "phrase": "3 bathrooms"
+            },
+            {
+              "phrase": "Terrace"
+            },
+            {
+              "phrase": "1st floor exterior"
+            },
+            {
+              "phrase": "With lift"
+            },
+            {
+              "phrase": "Parking space included in the price"
+            },
+            {
+              "phrase": "Second hand/good condition"
+            }
+          ]
+        },
+        {
+          "key": "layout",
+          "title": "Building",
+          "detailFeatures": [
+            {
+              "phrase": "Built in 1964"
+            }
+          ]
+        },
+        {
+          "key": "equipment",
+          "title": "Equipment",
+          "detailFeatures": [
+            {
+              "phrase": "Fitted wardrobes"
+            },
+            {
+              "phrase": "Air conditioning"
+            },
+            {
+              "phrase": "Individual heating"
+            }
+          ]
+        },
+        {
+          "key": "costs",
+          "title": "Price",
+          "detailFeatures": [
+            {
+              "phrase": "Property price: € 1,050,000"
+            },
+            {
+              "phrase": "Price per m²: 6,402 €/m²"
+            }
+          ]
+        }
+      ],
+      "floorNumberDescription": "1st floor",
+      "layoutDescription": "1st floor exterior with lift"
+    },
+    "multimedia": {
+      "images": [
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3tR53Ppt3Pvd3Bgh6gKP3egYlJcj1m6jL?Expires=1796245036&Signature=MEUCIEoSJSCsd4I9IVvg4YJ3mgm36TYM6V18aQx5fPd6Z9okAiEAzMUPUGvgwiduQPZ3XeZlyABZvFfIuTf7X9uV4hkHmiQ_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "livingRoom",
+          "localizedName": "Living room",
+          "multimediaId": 1429632100,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/1/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3qAt3JYB3DIB3Bgh6gKP3egYlBsj1m6jL?Expires=1796245036&Signature=MEYCIQCmQGWa8R49m098arjU6-qfJ0dH~wnmSslF~0MU-2dXOgIhANn05t~48Zf1Lmt6Y-4eefx6OLhX0dtZVitVg5~lfpTW&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "livingRoom",
+          "localizedName": "Living room",
+          "multimediaId": 1429632101,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/2/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3PgZ3Cwx3Pgx3Bgh6gKP3egYlesj1m6jL?Expires=1796245036&Signature=MEQCIGlNsk~JC-VWzNNdkwykDVFQN1oha-cLp7qMuLNV7Sx9AiAdonkAanxJW9AyJeRDfc-YJWdbXMP2Klm533MH7Zbbrw__&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "livingRoom",
+          "localizedName": "Living room",
+          "multimediaId": 1429632102,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/3/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3ept3ziV3gPd3Bgh6gKP3egYl98j1m6jL?Expires=1796245036&Signature=MEUCIQCCXsCW9IOxbMAXDYHze5vA433U3l0Vjld0dqlmz7Su6gIgYJjtYE3SYuydqGoqJGThgnPgY0y2yCa6rOyMmEfK0Uo_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "unknown",
+          "localizedName": "Unknown",
+          "multimediaId": 1429632103,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/4/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3HgZ3Ph53m6h3Bgh6gKP3egYlCMj1m6jL?Expires=1796245036&Signature=MEUCIQCzLe7sIjsgqjd9cKM0zYrKcEV6sVW4AtzAMk29nRk1gwIgacaUVyQ9OUfYbXsunrfTv7bh1EM~fJtxaBD0TQqff-c_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "kitchen",
+          "localizedName": "Kitchen",
+          "multimediaId": 1429632104,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/5/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3JR53zoB3gD53Bgh6gKP3egb3DMj1m6jL?Expires=1796245036&Signature=MEQCIFEsPdFItd9MY7toO5knMVZ~yBZ8G1RMisJBylldIxeqAiBBOaDfzE5m~XmbXK2-uFJiL2AgCWFRCc6LR31DKcBThw__&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "kitchen",
+          "localizedName": "Kitchen",
+          "multimediaId": 1429632135,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/6/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3Hh53tdp3Hnp3Bgh6gKP3egb3o8j1m6jL?Expires=1796245036&Signature=MEUCIE-MJk6La24pby8gHrQGEVAPsuc7Z2BpBd3nRmL~K2ctAiEA2xTyMqLuMMaBE8Fn3nZivcHROv6X17wilOEwVvWkbxs_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "kitchen",
+          "localizedName": "Kitchen",
+          "multimediaId": 1429632136,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/7/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3Cx53gPd3CD53Bgh6gKP3egb3C8j1m6jL?Expires=1796245036&Signature=MEUCIQCIpwjYRVo1pdVM8XU9y0S~bfttb~6di1Qm29Za60erQgIgBbk25~wDksI2rx0rA1UDuMI25OY2X7QfzcwY9onVObY_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "livingRoom",
+          "localizedName": "Living room",
+          "multimediaId": 1429632137,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/8/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3DKh395t3zgh3Bgh6gKP3egb3Psj1m6jL?Expires=1796245036&Signature=MEQCIFyacCOYQfcEAzub5eqfJRHEla-U5gGNFQrDx5d2K3MYAiBQUMZAI7xQJ9GzN4zTEvi8ZqIq~c8zj8Raz2~-t4KYPA__&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "bedroom",
+          "localizedName": "Bedroom",
+          "multimediaId": 1429632138,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/9/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3o6h3DAt3CwZ3Bgh6gKP3egb3gMj1m6jL?Expires=1796245036&Signature=MEUCIGLTuGLN4fdbUTpjcLTltdNdP5UmKCjHkj5j~v-Ec7khAiEAoZmfs82qv9E5BPWxcssd-nsIdZjq1qveoMabMc0-eeU_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "terrace",
+          "localizedName": "Terrace",
+          "multimediaId": 1429632139,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/10/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1000,
+          "height": 1500,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3C6N399p3Bgt3Bgh6gKP3egYIJcj1m6jL?Expires=1796245036&Signature=MEUCIQCcCOLYnrD2lmbz1s2RXi1CdZEpLVnwpPY9abVnWM~JIQIgb7OAbGX6WtmOlVxPwzbeR~BZcUWo5AXhxJDMYwf5JiY_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "unknown",
+          "localizedName": "Unknown",
+          "multimediaId": 1429632140,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/11/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3o9p39wh3CAh3Bgh6gKP3egYIBsj1m6jL?Expires=1796245036&Signature=MEUCIGQ3VEXUFotd62GoSPfOqWagmDLYFKzXOC7-sZGunMkRAiEAirxudkqIZpIgVXCrywqKTy6nDftBQXUC8NmmNWS9KL4_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "unknown",
+          "localizedName": "Unknown",
+          "multimediaId": 1429632141,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/12/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3JR53tQt3qIB3Bgh6gKP3egYIesj1m6jL?Expires=1796245036&Signature=MEQCIENLlP4seE807NdJWqey5DJeNeM0yMD2AxBXOgkhbLfJAiAoRgdNjMuvf2K4X0vvYc~CXR6qIlPsiWSTPs6v33vI~A__&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "bathroom",
+          "localizedName": "Bathroom",
+          "multimediaId": 1429632142,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/13/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3Cx53gAx3m6h3Bgh6gKP3egYI98j1m6jL?Expires=1796245036&Signature=MEUCIGRllbAOnMdFflAX3cM~WgSE1MM2vXW~r2coMlH8ck3PAiEAk6NM20d9QY4-H~J5PDQI6LZt~NFfVTmVR9zRhXIjoD4_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "bathroom",
+          "localizedName": "Bathroom",
+          "multimediaId": 1429632143,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/14/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3BgZ3gHp3o9p3Bgh6gKP3egYICMj1m6jL?Expires=1796245036&Signature=MEUCIQDXmj4SoMYKrDrD2J23jZaSu-xna8I~ddMQUsMkAqoopwIgSZCPXIkMSuNltYr2Tg1OXKkUW4tWLo4nqayaQ8iIMBA_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "bedroom",
+          "localizedName": "Bedroom",
+          "multimediaId": 1429632144,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/15/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3Hgt3JQt3Hnp3Bgh6gKP3egYIDMj1m6jL?Expires=1796245036&Signature=MEUCIQCIxikZbbYGOtb-wSwJ-MXM7gU4wIAItoe9jJX5cYRh1AIgcT7m2BVZ6D7WgL9XZiJye9hf9emd-mlKhc9Ez6RKfn4_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "bedroom",
+          "localizedName": "Bedroom",
+          "multimediaId": 1429632145,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/16/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1000,
+          "height": 1500,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3Bh53eqN32qN3Bgh6gKP3egYIo8j1m6jL?Expires=1796245036&Signature=MEUCIQCQKSpQOpwPhrHG29QhOqBDKkqWHogfZ9LqADEuTAfrFwIgSaWbyzfSTFX-IJxASSGtRV7JuCmNPUmG-KzCPuFywi4_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "bathroom",
+          "localizedName": "Bathroom",
+          "multimediaId": 1429632146,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/17/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1000,
+          "height": 1500,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3tc539wZ3gAh3Bgh6gKP3egYIC8j1m6jL?Expires=1796245036&Signature=MEQCIAhX-WPFKUQP1QEwSlzwGYYXNzEMWDme~hMUBfEJPQyZAiBppkI47jySHm1RLnCmeflu2dJU0hIP~8ZSdEhio9~hnA__&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "bathroom",
+          "localizedName": "Bathroom",
+          "multimediaId": 1429632147,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/18/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3JQh39_d3C4B3Bgh6gKP3egYIPsj1m6jL?Expires=1796245036&Signature=MEYCIQCllYWnNwKHB2mjrNX1sS3LbN0BMeVmpzWL3V3ziBm9-QIhALFRi6ue5Hx5GaecS37zVkrKjYw-rVn2NpIoQNyxsGg8&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "bedroom",
+          "localizedName": "Bedroom",
+          "multimediaId": 1429632148,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/19/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3tQt3HoB32tp3Bgh6gKP3egYIgMj1m6jL?Expires=1796245036&Signature=MEUCIQChC2xvO9-NrBXcFzjrOpDmLtkut8lRdyuYFOv1r6FA5gIgO-jo9NBl4xTVLwAqwac2QFyEeVM-2AIFFkRsUt-aBOI_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "bedroom",
+          "localizedName": "Bedroom",
+          "multimediaId": 1429632149,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/20/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3DKh395t3qLV3Bgh6gKP3egYMJcj1m6jL?Expires=1796245036&Signature=MEUCIAg5ovUGrJHOwtuI3bdtXoa~vjso8SETQu~DbZdPXNG1AiEA8Uej1hYhjOeWil1rhKMR-ErTGyU94ON3ReLHooU1ZXs_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "bedroom",
+          "localizedName": "Bedroom",
+          "multimediaId": 1429632150,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/21/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F32gx3zrV3es53Bgh6gKP3egYMBsj1m6jL?Expires=1796245036&Signature=MEUCIQDgRvBzO86pJFKIcgg5ZpKff78KAZUIVcutdX26LHulbwIgf9WrQTuXvquxtU2fGZK7pOorf0C-t169LvohZ64Dkmg_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "bedroom",
+          "localizedName": "Bedroom",
+          "multimediaId": 1429632151,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/22/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F395t3zpt3DB53BgglCPcL94D3Bsj1m6jL?Expires=1796245036&Signature=MEQCIALEP2Y4ZQm~-dgWE8e3iw89IwPTL4mtzqjtUEyaEWJxAiBBq4XjzXuWzvTuliOzCzKI4Dbh0YWWSYyFZwnKIWSr0Q__&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "energyCertification",
+          "localizedName": "Energy certification",
+          "multimediaId": 1404373931,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/23/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 845,
+          "height": 834,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3Bs532rV3evd3BggIC_d6CwgL98j1m6jL?Expires=1796245036&Signature=MEUCIQCAWgZJ9Cjkvd~-PkK4Rfo8vl9AHoPdMUpa9-aGZcI-ZQIgFynxK~YmGYn78eZZSweqOOYkSrs4-Vw~7Sy-Z4QmGi8_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "plan",
+          "localizedName": "Plan",
+          "multimediaId": 1447327473,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/plano/1/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1100,
+          "height": 1500,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3tQZ32gZ3Pj53BgglCPcL94B6gMj1m6jL?Expires=1796245036&Signature=MEUCIGY~eqHCIDw46iEuusO0Hj1sESbrFsGVDE7ggP~fkYv2AiEA14QvfIOxHmz8kUEB8lM54L5OivO01r2wjdLh2xOC9hA_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "plan",
+          "localizedName": "Plan",
+          "multimediaId": 1404373929,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/plano/2/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1180,
+          "height": 723,
+          "aiGenerated": false
+        },
+        {
+          "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3gD532s53o3p3BgiAo4CjCCUMesj1m6jL?Expires=1796245036&Signature=MEUCIQDerFbkWQyDNmpxWhJ2mj15WGQdzHs5pTaGI-8dTLo0LQIgQ8RXwAqZhTVqgTP4RCvA7t8CkdR8gfXC6DikJq8w9B0_&Key-Pair-Id=K20EOYVFELHOX5",
+          "tag": "livingRoom",
+          "localizedName": "Living room",
+          "multimediaId": 1496964052,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/foto/24/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": false,
+          "width": 1500,
+          "height": 1000,
+          "aiGenerated": false
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://st3v.idealista.com/9f/2f/5d/hd_1447327461.mp4",
+          "thumbnail": "https://st3v.idealista.com/9f/2f/5d/1447327461.jpg",
+          "multimediaId": 1447327461,
+          "hasExternalVideoPlayer": null,
+          "isProfessionalVideo": true,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/video/1/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": true
+        }
+      ],
+      "virtual3DTours": [
+        {
+          "url": "https://my.matterport.com/show/?m=enzC5my4Vji&lang=en",
+          "thumbnail": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3qAt3JYB3DIB3Bgh6gKP3egYlBsj1m6jL?Expires=1796245036&Signature=MEUCIQCnYeSdJbV6NlpmkiSsnwyn1NsAf~MayIvzKKpJ2AMy7QIgIKtkv0P1cmrtyqOwAf2R4N2Wi8MMzWnVFrszN0O5PUU_&Key-Pair-Id=K20EOYVFELHOX5",
+          "category": "3d",
+          "tourType": "matterport",
+          "creationDate": 1781508938766,
+          "deeplinkUrl": "https://www.idealista.com/en/inmueble/110413083/3d-tour/1/?utm_medium=socialmedia&utm_campaign=private_sendadpicturetofriend&utm_source=notifications",
+          "madeByIdealista": true
+        }
+      ],
+      "hasMultimediasMadeByIdealista": true,
+      "homestagings": [
+        {
+          "original": {
+            "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3Cx53gPd3CD53Bgh6gKP3egb3C8j1m6jL?Expires=1796245036&Signature=MEUCIH6uicQjFsDOKWxZTNVuKFArIXHtB9hkIivS~7u9ZBSKAiEAopUK0YYAyNSFH9WKVb9G2o-pt5izoC8U-YD4I-YevCI_&Key-Pair-Id=K20EOYVFELHOX5",
+            "tag": "livingRoom",
+            "localizedName": "Living room",
+            "multimediaId": 1429632137,
+            "madeByIdealista": false,
+            "width": 1500,
+            "height": 1000
+          },
+          "rendered": {
+            "url": "https://img4.idealista.com/s/v1/2rv6QcEy-cuQdXUAdXd3m13Gd1k6LQgld1rIiX73iZCyyEgHqGnBZsgy4s5om8jizmbkm8F3gD532s53o3p3BgiAo4CjCCUMesj1m6jL?Expires=1796245036&Signature=MEUCICBmUUm276ErsVQO-vlepatXjd0qgL6FbpihijCMt7NIAiEAw63mzpEPmfc9GcrTxQWSsZ6gr09keSwpY8mCqGvwbCs_&Key-Pair-Id=K20EOYVFELHOX5",
+            "tag": "livingRoom",
+            "localizedName": "Living room",
+            "multimediaId": 1496964052,
+            "madeByIdealista": false,
+            "width": 1500,
+            "height": 1000
+          }
+        }
+      ]
+    },
+    "ubication": {
+      "title": "Calle del Corazón de María",
+      "latitude": 40.4438666,
+      "longitude": -3.6664272,
+      "hasHiddenAddress": true,
+      "administrativeAreaLevel1": "Madrid capital, Madrid",
+      "administrativeAreaLevel2": "Madrid",
+      "administrativeAreaLevel3": "District Chamartín",
+      "administrativeAreaLevel4": "Subdistrict Prosperidad",
+      "administrativeAreaLevel1Id": "0-EU-ES-28",
+      "locationId": "0-EU-ES-28-07-001-079-05-002",
+      "locationName": "District Chamartín, Madrid"
+    },
+    "country": "es",
+    "contactInfo": {
+      "commercialName": "Engel & Völkers Madrid",
+      "contactName": "Engel & Völkers Madrid MMC",
+      "externalReference": "W-04856A",
+      "userType": "professional",
+      "agencyLogo": "https://st3.idealista.com/56/f1/09/engel-volkers-madrid.gif",
+      "contactMethod": "all",
+      "micrositeShortName": "engel-volkers-madrid",
+      "phone1": {
+        "phoneNumber": "919386811",
+        "formattedPhone": "919 38 68 11",
+        "prefix": "34",
+        "phoneNumberForMobileDialing": "+34919386811",
+        "nationalNumber": true,
+        "formattedPhoneWithPrefix": "+34 919 38 68 11"
+      },
+      "phone2": null,
+      "address": {
+        "streetName": "Génova",
+        "streetNumber": 27,
+        "locationName": "Madrid",
+        "postalCode": "28004"
+      },
+      "agentInfo": null,
+      "profilePicture": null,
+      "inVirtualMicrosite": false,
+      "sharedSeekerProfile": false,
+      "totalAds": 0,
+      "professional": true,
+      "chatEnabled": false,
+      "needLoginForContact": false,
+      "needLoginForPhone": false,
+      "corporateVideo": {
+        "thumbnail": "https://st3v.idealista.com/b2/95/14/d_0_ov25842534.jpg",
+        "url": "https://st3v.idealista.com/b2/95/14/hd_ov25842534.mp4"
+      },
+      "corporatePhrase": {
+        "text": "World leader in premium real estate services, specializing in the brokerage of high-end residential and commercial properties. Since 1977, it has had more than 16,700 professionals operating under the brand internationally.",
+        "autoTranslated": true
+      },
+      "regulations": {}
+    },
+    "moreCharacteristics": {
+      "constructedArea": 164.0,
+      "usableArea": 144.0,
+      "roomNumber": 3,
+      "bathNumber": 3,
+      "floor": "1",
+      "flatLocation": "external",
+      "status": "good",
+      "exterior": true,
+      "lift": true,
+      "swimmingPool": false,
+      "garden": false,
+      "boxroom": false,
+      "terrace": null,
+      "airConditioning": null,
+      "housingFurnitures": "unknown",
+      "isDuplex": null,
+      "isStudio": null,
+      "isInTopFloor": null,
+      "communityCosts": null,
+      "energyCertificationType": "e",
+      "isAuction": null,
+      "agencyIsABank": false,
+      "modificationDate": 1796121197000,
+      "energyPerformance": 252
+    },
+    "energyCertification": {
+      "title": "Energy performance certificate",
+      "energyConsumption": {
+        "type": "e",
+        "value": 252.0,
+        "prefix": "Consumption:",
+        "suffix": "252 kwh/m² year"
+      },
+      "emissions": {
+        "type": "e",
+        "value": 52.0,
+        "prefix": "Emissions:",
+        "suffix": "52 kg CO2/m² year"
+      }
+    },
+    "labels": [],
+    "modificationDate": {
+      "value": 1796121197000,
+      "text": "Listing updated 10 hours ago"
+    },
+    "has360VHS": false,
+    "showSuggestedPrice": false,
+    "allowsRemoteVisit": false,
+    "allowsCounterOffers": true,
+    "allowsMortgageSimulator": true,
+    "comments": [
+      {
+        "propertyComment": "Exclusive renovated brand-new home with terrace in Chamartín\nWe present this spectacular home located on Avenida de América, in the Chamartín district, one of the best-connected and most in-demand areas of Madrid. The property is currently undergoing a complete renovation and will be delivered completely new, ready to move into.\n\nThe house features a spacious living-dining room with access to a sunny terrace, three bright bedrooms, an independent dressing room, two fully designed bathrooms, and a guest toilet. The kitchen is independent and will be delivered fully renovated. Additionally, the property includes a parking space and an independent storage room.\n\nAmong its main highlights are the brand-new renovation with high-quality standards and its south-facing orientation, which guarantees excellent natural light throughout the day. The building is in good condition and has an elevator.\n\nThis is an excellent turnkey opportunity in Chamartín: a spacious, exterior, and very bright home, completely renovated and with unbeatable connections, ideal for those who want to move into a new apartment in one of Madrid's most established areas without undertaking any construction or waiting periods.\n\nThe images shown correspond to project renders and the final result may vary.\nIts location is especially strategic, next to the Avenida de América interchange, with immediate access to the M-30 and the A-2, and surrounded by schools, shops, healthcare services, and a diverse gastronomic offering.\n\nSituated in the prestigious area of Prosperidad in Chamartín, Madrid, this exclusive property offers a luxurious lifestyle in one of the most sought-after areas of the Spanish capital. Chamartín is ideal for those seeking a combination of modernity and tradition, with easy access to the best cultural and gastronomic experiences Madrid has to offer.\n\nChamartín stands out for its tranquil and sophisticated atmosphere, offering a serene refuge within the dynamism of Madrid. Living here means enjoying the best of both worlds: the tranquility of a residential neighborhood with the vibrant city life just a step away. This enclave invites you to discover an unparalleled lifestyle, where each day becomes a unique experience.",
+        "autoTranslated": false,
+        "language": "en",
+        "defaultLanguage": false
+      },
+      {
+        "propertyComment": "Exclusiva vivienda reformada a estrenar con terraza en el corazón de Prosperidad\nPresentamos esta espectacular vivienda situada en Avenida de América, en el distrito de Chamartín, una de las zonas mejor comunicadas y con mayor demanda de Madrid. El inmueble se encuentra actualmente en proceso de reforma integral y se entregará completamente nuevo, listo para entrar a vivir.\n\nLa vivienda dispone de un amplio salón-comedor con salida a una terraza soleada, tres dormitorios luminosos, un vestidor independiente, dos baños completos de diseño y un aseo de cortesía. La cocina es independiente y se entrega totalmente renovada. Además, la propiedad incluye una plaza de parking y un trastero independiente.\n\nEntre sus principales puntos fuertes destacan la reforma a estrenar con altos estándares de calidad y su orientación sur, que garantiza una excelente entrada de luz natural durante todo el día. La finca se encuentra en buen estado de conservación y cuenta con ascensor. \n\nSe trata de una excelente oportunidad llave en mano en Chamartín: una vivienda amplia, exterior y muy luminosa, completamente renovada y con inmejorables conexiones, ideal para quienes desean estrenar piso en una de las zonas más consolidadas de Madrid sin asumir obras ni tiempos de espera.\n\nLas imágenes mostradas corresponden a renders del proyecto y el resultado final puede variar.\nSu ubicación es especialmente estratégica, junto al intercambiador de Avenida de América, con acceso inmediato a la M-30 y la A-2, y rodeada de colegios, comercios, servicios sanitarios y una variada oferta gastronómica.\n\nUbicado en la prestigiosa zona de Prosperidad en Chamartín, Madrid, este exclusivo inmueble ofrece un estilo de vida de lujo en una de las áreas más codiciadas de la capital española. Chamartín es ideal para aquellos que buscan una combinación de modernidad y tradición, con fácil acceso a las mejores experiencias culturales y gastronómicas que Madrid tiene para ofrecer.\n\nChamartín destaca por su ambiente tranquilo y sofisticado, ofreciendo un refugio sereno dentro del dinamismo de Madrid. Vivir aquí significa disfrutar de lo mejor de ambos mundos: la tranquilidad de un barrio residencial con la vibrante vida de la ciudad a un paso. Este enclave es una invitación a descubrir un estilo de vida sin igual, donde cada día se convierte en una experiencia única.",
+        "autoTranslated": false,
+        "language": "es",
+        "defaultLanguage": true
+      }
+    ],
+    "allowsAiAssistant": false,
+    "allowsProfileQualification": false,
+    "tracking": {
+      "isSuitableForRecommended": true,
+      "commercialDataId": 130044544
+    },
+    "allowsRecommendation": true,
+    "allowsAdStats": false
+  },
+  "market": "es"
+}

@@ -1,0 +1,54 @@
+{
+  "agency": {
+    "shortName": "engel-volkers-madrid",
+    "commercialName": "Engel & Völkers Madrid",
+    "commercialDataId": 130044544,
+    "activeSinceYear": "2014",
+    "slogan": "Líder mundial en servicios inmobiliarios premium, especializada en la intermediación de propiedades residenciales y comerciales de alta gama. Desde 1977, cuenta con más de 16.700 profesionales que operan bajo la marca a nivel internacional. ",
+    "corporatePhrase": {
+      "text": "Líder mundial en servicios inmobiliarios premium, especializada en la intermediación de propiedades residenciales y comerciales de alta gama. Desde 1977, cuenta con más de 16.700 profesionales que operan bajo la marca a nivel internacional. ",
+      "autoTranslated": false
+    },
+    "corporateVideo": {
+      "url": "https://st3v.idealista.com/b2/95/14/hd_ov25842534.mp4",
+      "thumbnail": "https://st3v.idealista.com/b2/95/14/d_0_ov25842534.jpg"
+    },
+    "agencyWebUrl": "http://www.engelvoelkers.com/es/",
+    "defaultOperation": "sale",
+    "defaultTypology": "homes",
+    "total": 6849,
+    "languages": [],
+    "hasChatEnabled": true,
+    "micrositeLeadAllowed": true,
+    "contactInfo": {
+      "proAgent": false,
+      "showContactButton": true,
+      "phone": "+34919386811",
+      "contactPhone": {
+        "phoneNumber": "919386811",
+        "formattedPhone": "919 38 68 11",
+        "prefix": "34",
+        "phoneNumberForMobileDialing": "+34919386811",
+        "nationalNumber": true,
+        "formattedPhoneWithPrefix": "+34 919 38 68 11"
+      },
+      "address": {
+        "streetName": "Génova",
+        "streetNumber": 27,
+        "locationName": "Madrid",
+        "postalCode": "28004",
+        "latitude": 40.4260113,
+        "longitude": -3.6921043
+      }
+    },
+    "multimedias": {
+      "mainImage": "https://st3.idealista.com/6a/72/a3/main-engel-volkers-madrid.jpg",
+      "brandingLogo": "https://st3.idealista.com/56/f1/09/engel-volkers-madrid.gif"
+    },
+    "regulations": {}
+  },
+  "listings": [],
+  "listingsTotal": 0,
+  "listingsPage": 1,
+  "market": "es"
+}
