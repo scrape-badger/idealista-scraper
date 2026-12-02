@@ -181,7 +181,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (227 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (226 KB)
 
 ### Search rentals in Lisbon
 
@@ -226,7 +226,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-rent.mjs) · [cURL](examples/curl/search-rent.sh) · [Output sample](output-samples/search-rent.json) (83 KB)
+[Node.js](examples/nodejs/search-rent.mjs) · [cURL](examples/curl/search-rent.sh) · [Output sample](output-samples/search-rent.json) (90 KB)
 
 ### Resolve a place to a location code
 
@@ -310,7 +310,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-all.mjs) · [cURL](examples/curl/search-all.sh) · [Output sample](output-samples/search-all.json) (591 KB)
+[Node.js](examples/nodejs/search-all.mjs) · [cURL](examples/curl/search-all.sh) · [Output sample](output-samples/search-all.json) (600 KB)
 
 ### Get property details
 
@@ -387,7 +387,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/agency.mjs) · [cURL](examples/curl/agency.sh) · [Output sample](output-samples/agency.json) (81 KB)
+[Node.js](examples/nodejs/agency.mjs) · [cURL](examples/curl/agency.sh) · [Output sample](output-samples/agency.json) (82 KB)
 
 ### Find the agency behind a phone number
 
@@ -461,15 +461,15 @@ A real response from `GET /v1/idealista/search`, trimmed to the first items of e
 
 ```json
 {
-  "total": 20124,
-  "totalPages": 671,
+  "total": 20132,
+  "totalPages": 672,
   "actualPage": 1,
   "itemsPerPage": 30,
   "elementList": [
     {
       "propertyCode": "111986894",
       "url": "https://www.idealista.com/inmueble/111986894/",
-      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwzOdwsedx6odwYIDAiAJfd6PvfI9Zuoyw?Expires=1796244923&Signature=MEYCIQCasjoqe-auLrkgn3UwI5TATFUKgV4dSN25Ce~nKrvgegIhAI-PLi9a…",
+      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwzOdwsedx6odwYIDAiAJfd6PvfI9Zuoyw?Expires=1796256575&Signature=MEYCIQCZJb1YmDKJM6kiWfIr3VLzgjrj~2-N~fdFi9olZwXuAgIhAKEBAmHt…",
       "externalReference": "M12223V",
       "numPhotos": 32,
       "price": 1795000.0,

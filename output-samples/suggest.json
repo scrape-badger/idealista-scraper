@@ -8,7 +8,7 @@
       "subTypeText": "Municipio",
       "zoiId": null,
       "suggestedLocationId": 28643,
-      "total": 20124,
+      "total": 20132,
       "divisible": true,
       "icon": null
     },
@@ -20,7 +20,7 @@
       "subTypeText": "Provincia",
       "zoiId": null,
       "suggestedLocationId": 30090,
-      "total": 34321,
+      "total": 34334,
       "divisible": true,
       "icon": null
     },
@@ -32,7 +32,7 @@
       "subTypeText": "Municipio",
       "zoiId": null,
       "suggestedLocationId": 24770,
-      "total": 570,
+      "total": 569,
       "divisible": true,
       "icon": null
     },
@@ -44,7 +44,7 @@
       "subTypeText": "Municipio",
       "zoiId": null,
       "suggestedLocationId": 24773,
-      "total": 69,
+      "total": 70,
       "divisible": false,
       "icon": null
     },

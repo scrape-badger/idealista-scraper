@@ -49,168 +49,9 @@
   },
   "listings": [
     {
-      "propertyCode": "107034117",
-      "url": "https://www.idealista.com/inmueble/107034117/",
-      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwuod5t6dwg-dwb39z4I9wsl94DI9Zuoyw?Expires=1796245038&Signature=MEUCIQC8NEqXqJ5biJ6057FvWzNlgH6hE543Zw0zPTacyT5SJgIgBtrnzyFQrnZI9aVlWTgIUtQmKz-cNJV5Nk2cwBaZ6hU_&Key-Pair-Id=K20EOYVFELHOX5",
-      "externalReference": "W-02X737",
-      "numPhotos": 31,
-      "price": 1195000.0,
-      "priceInfo": {
-        "price": {
-          "amount": 1195000.0,
-          "currencySuffix": "€",
-          "priceDropInfo": {
-            "formerPrice": 1225000.0,
-            "priceDropValue": 30000.0,
-            "priceDropPercentage": 2.0
-          }
-        }
-      },
-      "priceByArea": 9637.0,
-      "priceDropValue": 30000.0,
-      "priceDropPercentage": 2.0,
-      "dropDate": 1794294891000,
-      "propertyType": "flat",
-      "detailedType": {
-        "typology": "flat",
-        "subTypology": null
-      },
-      "operation": "sale",
-      "status": "good",
-      "newDevelopment": false,
-      "newDevelopmentFinished": null,
-      "newProperty": false,
-      "size": 124.0,
-      "rooms": 3,
-      "bathrooms": 2,
-      "floor": "2",
-      "exterior": true,
-      "hasLift": true,
-      "features": {
-        "hasSwimmingPool": false,
-        "hasTerrace": false,
-        "hasAirConditioning": true,
-        "hasBoxRoom": false,
-        "hasGarden": false
-      },
-      "parkingSpace": null,
-      "address": "Piso en Calle de València, La Dreta de l'Eixample, Barcelona",
-      "province": "Barcelona",
-      "municipality": "Barcelona",
-      "district": "Eixample",
-      "neighborhood": "La Dreta de l'Eixample",
-      "country": "es",
-      "locationId": "0-EU-ES-08-13-001-019-02-004",
-      "latitude": 41.3987219,
-      "longitude": 2.1689867,
-      "showAddress": false,
-      "description": "Vivienda premium completamente reformada a estrenar en Passeig Sant Joan Este exclusivo piso, recién renovado con materiales de alta gama, combina a la perfección el confort moderno con el encanto original del Eixample barcelonés. Consta de 3 dormitorios y 2 baños completos, equipados con las mejores marcas del mercado (Laufen, Blum, K-Lighting, Bosch, Neolith, entre otras). Los suelos de roble natural se entrelazan armoniosamente con las baldosas hidráulicas originales, preservando la esencia del modernismo catalán. El salón, con techos de 3 metros de altura y vigas catalanas originales, se inunda de luz natural gracias a tres grandes ventanales que dan acceso a tres balcones privados. Cada detalle ha sido cuidadosamente diseñado para ofrecer una experiencia de vida excepcional, donde la calidad y el estilo van de la mano. Situado en la codiciada Avenida Sant Joan, el piso goza de vistas abiertas a una de las zonas más dinámicas y agradables de la ciudad, rodeada de cafeterías, terrazas y un ambiente único. A solo unos minutos de las playas de Barcelona y de las zonas comerciales más exclusivas como Paseo de Gracia y Rambla Catalunya. Ubicación privilegiada en el encantador y vibrante Passeig de Sant Joan, flanqueado por acogedoras cafeterías y terrazas. El apartamento está a pocos minutos de las hermosas playas de Barcelona y de las principales calles comerciales de la ciudad, como el Paseo de Gracia y la Rambla de Catalunya. Cerca del transporte público, estaciones de bicicletas públicas y, en general, muy bien comunicado.",
-      "suggestedTexts": {
-        "title": "Piso en Calle de València, La Dreta de l'Eixample, Barcelona",
-        "subtitle": null
-      },
-      "multimedia": {
-        "images": [
-          {
-            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwuod5t6dwg-dwb39z4I9wsl94DI9Zuoyw?Expires=1796245038&Signature=MEQCIEC58ZFSAfVjQK6kHe84W6uNDPkvDwrXXX--vbDMFMEHAiBkeuMpSRen11iRP89HOlFgRuzzQGETKR9QAia2Q34a5g__&Key-Pair-Id=K20EOYVFELHOX5",
-            "tag": "unknown",
-            "localizedName": null,
-            "multimediaId": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null,
-            "width": null,
-            "height": null
-          }
-        ],
-        "videos": [
-          {
-            "url": "https://st3v.idealista.com/6d/2a/ee/1345829436.mp4",
-            "thumbnail": "https://st3v.idealista.com/6d/2a/ee/1345829436.jpg",
-            "multimediaId": 1345829436,
-            "hasExternalVideoPlayer": false,
-            "isProfessionalVideo": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null
-          },
-          {
-            "url": "https://st3v.idealista.com/e3/3d/00/1338133322.mp4",
-            "thumbnail": "https://st3v.idealista.com/e3/3d/00/d_0_1338133322.jpg",
-            "multimediaId": 1338133322,
-            "hasExternalVideoPlayer": false,
-            "isProfessionalVideo": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null
-          }
-        ],
-        "virtual3DTours": [
-          {
-            "url": "https://my.matterport.com/show/?m=qFoH9ijvnVi&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwuod5t6dwg-dwb39z4I9wsl94DI9Zuoyw?Expires=1796245038&Signature=MEQCIEC58ZFSAfVjQK6kHe84W6uNDPkvDwrXXX--vbDMFMEHAiBkeuMpSRen11iRP89HOlFgRuzzQGETKR9QAia2Q34a5g__&Key-Pair-Id=K20EOYVFELHOX5",
-            "category": "3d",
-            "tourType": null,
-            "creationDate": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null
-          }
-        ],
-        "hasMultimediasMadeByIdealista": null,
-        "homestagings": [
-          {
-            "original": {
-              "multimediaId": 1338437074
-            },
-            "rendered": {
-              "multimediaId": 1346542360
-            }
-          }
-        ]
-      },
-      "contactInfo": {
-        "commercialName": "Engel & Völkers Barcelona",
-        "contactName": "Engel & Völkers Barcelona",
-        "userType": "professional",
-        "agencyLogo": "https://st3.idealista.com/d3/de/38/engel-volkers-barcelona.gif",
-        "contactMethod": "all",
-        "micrositeShortName": "engel-volkers-barcelona",
-        "totalAds": 0,
-        "phone1": {
-          "phoneNumber": "936174996",
-          "formattedPhone": "936 17 49 96",
-          "prefix": "34",
-          "phoneNumberForMobileDialing": "+34936174996",
-          "nationalNumber": true
-        },
-        "phone2": null,
-        "needLoginForContact": false,
-        "needLoginForPhone": false
-      },
-      "hasVideo": true,
-      "hasPlan": true,
-      "has3DTour": true,
-      "has360": false,
-      "hasStaging": true,
-      "labels": [],
-      "highlight": {
-        "groupDescription": "Top+"
-      },
-      "ribbons": [],
-      "favourite": false,
-      "topHighlight": false,
-      "topPlus": true,
-      "topNewDevelopment": false,
-      "newDevelopmentHighlight": false,
-      "preferenceHighlight": false,
-      "urgentVisualHighlight": false,
-      "visualHighlight": false,
-      "luxuryVisibility": "PUBLIC",
-      "isOnlineBookingActive": false,
-      "savedAd": {},
-      "notes": []
-    },
-    {
       "propertyCode": "111587025",
       "url": "https://www.idealista.com/inmueble/111587025/",
-      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84-d4Ald6ibdwYICAZ6gAglPiXI9Zuoyw?Expires=1796245038&Signature=MEUCIB9g3mvqmVqSb9Jx3Ke2ah2LX~hJpT1hJCYILRML78DhAiEAhek3uclaH88l0T3OOK74~SML5l3oro8e4XnBA33R-pQ_&Key-Pair-Id=K20EOYVFELHOX5",
+      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84-d4Ald6ibdwYICAZ6gAglPiXI9Zuoyw?Expires=1796256580&Signature=MEQCIHWv2h-HL~1MrE4QMqBgA8fNvZf-aIrtddaqXifjeZ7CAiAL-L90JP8ZXeBJUB76LMJjQLnHTD3rqM9XTswc8B4CgA__&Key-Pair-Id=K20EOYVFELHOX5",
       "externalReference": "W-049QBO",
       "numPhotos": 62,
       "price": 1545000.0,
@@ -275,7 +116,7 @@
       "multimedia": {
         "images": [
           {
-            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84-d4Ald6ibdwYICAZ6gAglPiXI9Zuoyw?Expires=1796245038&Signature=MEQCIBbngPggIAto2gJhgB6jlaP8tF9KZSsbci8kMyk5DELzAiBcpYQARttk4EHkUNLxXQZifEI~cFkHVEwfCu7jOvjmUQ__&Key-Pair-Id=K20EOYVFELHOX5",
+            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84-d4Ald6ibdwYICAZ6gAglPiXI9Zuoyw?Expires=1796256580&Signature=MEUCIQDS1g9YSmPNTy4igB~VB~OeSU4AVmFGZPGFvxhblIFNegIgYwT0KOpnpjdp8UFbpxbnGSXzFXJn5AR-bNIy0glnuSw_&Key-Pair-Id=K20EOYVFELHOX5",
             "tag": "swimmingPool",
             "localizedName": null,
             "multimediaId": null,
@@ -308,7 +149,7 @@
         "virtual3DTours": [
           {
             "url": "https://floorfy.com/tour/2634114?play=no&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84-d4Ald6ibdwYICAZ6gAglPiXI9Zuoyw?Expires=1796245038&Signature=MEQCIBbngPggIAto2gJhgB6jlaP8tF9KZSsbci8kMyk5DELzAiBcpYQARttk4EHkUNLxXQZifEI~cFkHVEwfCu7jOvjmUQ__&Key-Pair-Id=K20EOYVFELHOX5",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84-d4Ald6ibdwYICAZ6gAglPiXI9Zuoyw?Expires=1796256580&Signature=MEUCIQDS1g9YSmPNTy4igB~VB~OeSU4AVmFGZPGFvxhblIFNegIgYwT0KOpnpjdp8UFbpxbnGSXzFXJn5AR-bNIy0glnuSw_&Key-Pair-Id=K20EOYVFELHOX5",
             "category": "360",
             "tourType": null,
             "creationDate": null,
@@ -317,7 +158,7 @@
           },
           {
             "url": "https://my.matterport.com/show/?m=EXsoZaqs7QB&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84-d4Ald6ibdwYICAZ6gAglPiXI9Zuoyw?Expires=1796245038&Signature=MEQCIBbngPggIAto2gJhgB6jlaP8tF9KZSsbci8kMyk5DELzAiBcpYQARttk4EHkUNLxXQZifEI~cFkHVEwfCu7jOvjmUQ__&Key-Pair-Id=K20EOYVFELHOX5",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84-d4Ald6ibdwYICAZ6gAglPiXI9Zuoyw?Expires=1796256580&Signature=MEUCIQDS1g9YSmPNTy4igB~VB~OeSU4AVmFGZPGFvxhblIFNegIgYwT0KOpnpjdp8UFbpxbnGSXzFXJn5AR-bNIy0glnuSw_&Key-Pair-Id=K20EOYVFELHOX5",
             "category": "3d",
             "tourType": null,
             "creationDate": null,
@@ -382,7 +223,7 @@
     {
       "propertyCode": "106927548",
       "url": "https://www.idealista.com/inmueble/106927548/",
-      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84Ldx6bd9qodwYIJQujPqMGBj7I9Zuoyw?Expires=1796245038&Signature=MEYCIQCLoVT7dMa2og9KWgHg0g1TJG57Cxyxb0QEP8V6i8sGswIhAPz38ATWFDxvA2d7ESjxzaooe8pu7ag3EiNqCb5auA9b&Key-Pair-Id=K20EOYVFELHOX5",
+      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84Ldx6bd9qodwYIJQujPqMGBj7I9Zuoyw?Expires=1796256580&Signature=MEQCIDniqr-sZMgjB-QWiyP9x1rkvCv2aVF2iogGSDSl4BT4AiBVqLFOCxubEU~UZGjjaRSk8JwsWoWVf90QHRAZ5KzIng__&Key-Pair-Id=K20EOYVFELHOX5",
       "externalReference": "W-02UEQM",
       "numPhotos": 54,
       "price": 2300000.0,
@@ -443,7 +284,7 @@
       "multimedia": {
         "images": [
           {
-            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84Ldx6bd9qodwYIJQujPqMGBj7I9Zuoyw?Expires=1796245038&Signature=MEUCIQCkiVT02V9RrVcdeuCi6aO3qapY9XhTxYc3v2cl8jECAwIgWGem8iUJZFOOCRt2WPSXuoavVOhWXNN6VQbMJRsN6~s_&Key-Pair-Id=K20EOYVFELHOX5",
+            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84Ldx6bd9qodwYIJQujPqMGBj7I9Zuoyw?Expires=1796256580&Signature=MEUCIQDSq5tMJeSm9esD3Ey3mtHTdMfzHZMyCTzcpIrxrsg7bwIgO89D~PuoCjoXCJSKYOd6NwDK9MLxLV3cQ5HoNEu3qCY_&Key-Pair-Id=K20EOYVFELHOX5",
             "tag": "livingRoom",
             "localizedName": null,
             "multimediaId": null,
@@ -467,7 +308,7 @@
         "virtual3DTours": [
           {
             "url": "https://my.matterport.com/show/?m=LVw7VHwKasm&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84Ldx6bd9qodwYIJQujPqMGBj7I9Zuoyw?Expires=1796245038&Signature=MEUCIQCkiVT02V9RrVcdeuCi6aO3qapY9XhTxYc3v2cl8jECAwIgWGem8iUJZFOOCRt2WPSXuoavVOhWXNN6VQbMJRsN6~s_&Key-Pair-Id=K20EOYVFELHOX5",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd84Ldx6bd9qodwYIJQujPqMGBj7I9Zuoyw?Expires=1796256580&Signature=MEUCIQDSq5tMJeSm9esD3Ey3mtHTdMfzHZMyCTzcpIrxrsg7bwIgO89D~PuoCjoXCJSKYOd6NwDK9MLxLV3cQ5HoNEu3qCY_&Key-Pair-Id=K20EOYVFELHOX5",
             "category": "3d",
             "tourType": null,
             "creationDate": null,
@@ -535,9 +376,168 @@
       "notes": []
     },
     {
+      "propertyCode": "107034117",
+      "url": "https://www.idealista.com/inmueble/107034117/",
+      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwuod5t6dwg-dwb39z4I9wsl94DI9Zuoyw?Expires=1796256580&Signature=MEYCIQDz43H9FprtKPk3uMGZmFGhkgZSxxIgUI4c082D3w2rUAIhAKWEnpHq7lJ-gq3~DHCLkJoZEJX0OJLMrxnlkNxf25HD&Key-Pair-Id=K20EOYVFELHOX5",
+      "externalReference": "W-02X737",
+      "numPhotos": 31,
+      "price": 1195000.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1195000.0,
+          "currencySuffix": "€",
+          "priceDropInfo": {
+            "formerPrice": 1225000.0,
+            "priceDropValue": 30000.0,
+            "priceDropPercentage": 2.0
+          }
+        }
+      },
+      "priceByArea": 9637.0,
+      "priceDropValue": 30000.0,
+      "priceDropPercentage": 2.0,
+      "dropDate": 1794294891000,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "sale",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 124.0,
+      "rooms": 3,
+      "bathrooms": 2,
+      "floor": "2",
+      "exterior": true,
+      "hasLift": true,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": false,
+        "hasAirConditioning": true,
+        "hasBoxRoom": false,
+        "hasGarden": false
+      },
+      "parkingSpace": null,
+      "address": "Piso en Calle de València, La Dreta de l'Eixample, Barcelona",
+      "province": "Barcelona",
+      "municipality": "Barcelona",
+      "district": "Eixample",
+      "neighborhood": "La Dreta de l'Eixample",
+      "country": "es",
+      "locationId": "0-EU-ES-08-13-001-019-02-004",
+      "latitude": 41.3987219,
+      "longitude": 2.1689867,
+      "showAddress": false,
+      "description": "Vivienda premium completamente reformada a estrenar en Passeig Sant Joan Este exclusivo piso, recién renovado con materiales de alta gama, combina a la perfección el confort moderno con el encanto original del Eixample barcelonés. Consta de 3 dormitorios y 2 baños completos, equipados con las mejores marcas del mercado (Laufen, Blum, K-Lighting, Bosch, Neolith, entre otras). Los suelos de roble natural se entrelazan armoniosamente con las baldosas hidráulicas originales, preservando la esencia del modernismo catalán. El salón, con techos de 3 metros de altura y vigas catalanas originales, se inunda de luz natural gracias a tres grandes ventanales que dan acceso a tres balcones privados. Cada detalle ha sido cuidadosamente diseñado para ofrecer una experiencia de vida excepcional, donde la calidad y el estilo van de la mano. Situado en la codiciada Avenida Sant Joan, el piso goza de vistas abiertas a una de las zonas más dinámicas y agradables de la ciudad, rodeada de cafeterías, terrazas y un ambiente único. A solo unos minutos de las playas de Barcelona y de las zonas comerciales más exclusivas como Paseo de Gracia y Rambla Catalunya. Ubicación privilegiada en el encantador y vibrante Passeig de Sant Joan, flanqueado por acogedoras cafeterías y terrazas. El apartamento está a pocos minutos de las hermosas playas de Barcelona y de las principales calles comerciales de la ciudad, como el Paseo de Gracia y la Rambla de Catalunya. Cerca del transporte público, estaciones de bicicletas públicas y, en general, muy bien comunicado.",
+      "suggestedTexts": {
+        "title": "Piso en Calle de València, La Dreta de l'Eixample, Barcelona",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwuod5t6dwg-dwb39z4I9wsl94DI9Zuoyw?Expires=1796256580&Signature=MEYCIQCjB3HjVNeSWjwEIugoyOIuJW2G0wWFXnNMxg3yxbmq2AIhAPkHMyl2xPgQxIjfDsbjPnG1t4Rbo8iLkExB72PEa0zz&Key-Pair-Id=K20EOYVFELHOX5",
+            "tag": "unknown",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://st3v.idealista.com/6d/2a/ee/1345829436.mp4",
+            "thumbnail": "https://st3v.idealista.com/6d/2a/ee/1345829436.jpg",
+            "multimediaId": 1345829436,
+            "hasExternalVideoPlayer": false,
+            "isProfessionalVideo": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null
+          },
+          {
+            "url": "https://st3v.idealista.com/e3/3d/00/1338133322.mp4",
+            "thumbnail": "https://st3v.idealista.com/e3/3d/00/d_0_1338133322.jpg",
+            "multimediaId": 1338133322,
+            "hasExternalVideoPlayer": false,
+            "isProfessionalVideo": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null
+          }
+        ],
+        "virtual3DTours": [
+          {
+            "url": "https://my.matterport.com/show/?m=qFoH9ijvnVi&lang=es",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwuod5t6dwg-dwb39z4I9wsl94DI9Zuoyw?Expires=1796256580&Signature=MEYCIQCjB3HjVNeSWjwEIugoyOIuJW2G0wWFXnNMxg3yxbmq2AIhAPkHMyl2xPgQxIjfDsbjPnG1t4Rbo8iLkExB72PEa0zz&Key-Pair-Id=K20EOYVFELHOX5",
+            "category": "3d",
+            "tourType": null,
+            "creationDate": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null
+          }
+        ],
+        "hasMultimediasMadeByIdealista": null,
+        "homestagings": [
+          {
+            "original": {
+              "multimediaId": 1338437074
+            },
+            "rendered": {
+              "multimediaId": 1346542360
+            }
+          }
+        ]
+      },
+      "contactInfo": {
+        "commercialName": "Engel & Völkers Barcelona",
+        "contactName": "Engel & Völkers Barcelona",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.com/d3/de/38/engel-volkers-barcelona.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "engel-volkers-barcelona",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "936174996",
+          "formattedPhone": "936 17 49 96",
+          "prefix": "34",
+          "phoneNumberForMobileDialing": "+34936174996",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": true,
+      "hasPlan": true,
+      "has3DTour": true,
+      "has360": false,
+      "hasStaging": true,
+      "labels": [],
+      "highlight": {
+        "groupDescription": "Top+"
+      },
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": true,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "luxuryVisibility": "PUBLIC",
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
       "propertyCode": "109790346",
       "url": "https://www.idealista.com/inmueble/109790346/",
-      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwujdwuod7V6dwb3gCWj9wwI9z7I9Zuoyw?Expires=1796245038&Signature=MEUCIFZAz9tHozsS0Q~Ay5~aXmTSjgYTqGRX1mEPLBqvrVLDAiEA0tKWmIEx0QAcOi7Jw9iM8JUohws4zGG5qUQRLXtfdm0_&Key-Pair-Id=K20EOYVFELHOX5",
+      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwujdwuod7V6dwb3gCWj9wwI9z7I9Zuoyw?Expires=1796256580&Signature=MEQCIGr7ctph~q6TBdEdfTdQRCN~LpUsQ3C4d1irYKV4EJrMAiA-B8oZ1dIN-vgFmWagEhdvbET-zJLTLPDGt7P7muH75A__&Key-Pair-Id=K20EOYVFELHOX5",
       "externalReference": "W-030F7C",
       "numPhotos": 66,
       "price": 615000.0,
@@ -594,7 +594,7 @@
       "multimedia": {
         "images": [
           {
-            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwujdwuod7V6dwb3gCWj9wwI9z7I9Zuoyw?Expires=1796245038&Signature=MEUCIQCERnnYLL~yY-O4J4Jf33HIseiRSuu8mYwFbKvt3ytC-AIgCxtq8pywj3mXAkvU4d~dEvML4Pgf8qPX6VaRSLyKosA_&Key-Pair-Id=K20EOYVFELHOX5",
+            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwujdwuod7V6dwb3gCWj9wwI9z7I9Zuoyw?Expires=1796256580&Signature=MEQCID7mIlKNsSx2yRGY6r9mhOeImpzrs-t24EMmRfRsNNVCAiASakx0h0F9hSOHPqlo7pqgjkaN0c~Q70m-drmH6qEDwg__&Key-Pair-Id=K20EOYVFELHOX5",
             "tag": "livingRoom",
             "localizedName": null,
             "multimediaId": null,
@@ -618,7 +618,7 @@
         "virtual3DTours": [
           {
             "url": "https://my.matterport.com/show/?m=tnYdiXuDFxg&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwujdwuod7V6dwb3gCWj9wwI9z7I9Zuoyw?Expires=1796245038&Signature=MEUCIQCERnnYLL~yY-O4J4Jf33HIseiRSuu8mYwFbKvt3ytC-AIgCxtq8pywj3mXAkvU4d~dEvML4Pgf8qPX6VaRSLyKosA_&Key-Pair-Id=K20EOYVFELHOX5",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwujdwuod7V6dwb3gCWj9wwI9z7I9Zuoyw?Expires=1796256580&Signature=MEQCID7mIlKNsSx2yRGY6r9mhOeImpzrs-t24EMmRfRsNNVCAiASakx0h0F9hSOHPqlo7pqgjkaN0c~Q70m-drmH6qEDwg__&Key-Pair-Id=K20EOYVFELHOX5",
             "category": "3d",
             "tourType": null,
             "creationDate": null,
@@ -680,304 +680,9 @@
       "notes": []
     },
     {
-      "propertyCode": "112831662",
-      "url": "https://www.idealista.com/inmueble/112831662/",
-      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwa1dwujd7UIdwYIPvejeoCjowvI9Zuoyw?Expires=1796245038&Signature=MEUCIQCZnz6yQ05AwTjHlvDl92DFnCw0S8HbjS5JaWzur5s4mgIgAdDzb3-ainkm8L1HoLtlrEg2H3ODSXoeC2ptZUvdfxQ_&Key-Pair-Id=K20EOYVFELHOX5",
-      "externalReference": "W-04C3RB",
-      "numPhotos": 37,
-      "price": 495000.0,
-      "priceInfo": {
-        "price": {
-          "amount": 495000.0,
-          "currencySuffix": "€",
-          "priceDropInfo": null
-        }
-      },
-      "priceByArea": 4950.0,
-      "priceDropValue": null,
-      "priceDropPercentage": null,
-      "dropDate": null,
-      "propertyType": "flat",
-      "detailedType": {
-        "typology": "flat",
-        "subTypology": null
-      },
-      "operation": "sale",
-      "status": "good",
-      "newDevelopment": false,
-      "newDevelopmentFinished": null,
-      "newProperty": false,
-      "size": 100.0,
-      "rooms": 3,
-      "bathrooms": 1,
-      "floor": "1",
-      "exterior": true,
-      "hasLift": true,
-      "features": {
-        "hasSwimmingPool": false,
-        "hasTerrace": false,
-        "hasAirConditioning": true,
-        "hasBoxRoom": false,
-        "hasGarden": false
-      },
-      "parkingSpace": null,
-      "address": "Piso en Calle de Martí l'Humà, La Petxina, València",
-      "province": "València",
-      "municipality": "València",
-      "district": "Extramurs",
-      "neighborhood": "La Petxina",
-      "country": "es",
-      "locationId": "0-EU-ES-46-02-002-250-03-003",
-      "latitude": 39.4713295,
-      "longitude": -0.3900166,
-      "showAddress": false,
-      "description": "Comoda vivienda en La Pechina Engel & Völkers presenta este práctico piso de 3 dormitorios completamente reformado en una primera planta, la opción ideal tanto para compradores locales como para inversores extranjeros que buscan una vivienda \"llave en mano\", funcional y lista para entrar a vivir sin necesidad de reformas ni complicaciones. Su distribución optimizada aprovecha cada metro cuadrado mediante un salón-comedor con cocina integrada de diseño, perfecto para la vida cotidiana. Consta de tres dormitorios con armarios empotrados para maximizar el almacenamiento, un baño renovado en 2025 con acabados modernos y equipamiento de alta practicidad: aire acondicionado por conductos, excelente aislamiento térmico y acústico con ventanas de doble cristal, suelos laminados de gran durabilidad e iluminación LED regulable. Ya sea como primera residencia cómoda e impecable en una ubicación estratégica o como inversión sin gastos adicionales de puesta a punto, esta propiedad ofrece la máxima rentabilidad y confort desde el primer día. Ubicado en La Pechina, un barrio residencial tranquilo, familiar y perfectamente consolidado de Valencia, este entorno destaca por su excelente calidad de vida al permitir ir caminando al centro histórico en apenas 10-15 minutos y disfrutar de la cercanía inmediata al Jardín del Turia y al Complex Esportiu Petxina. La zona cuenta con una variada oferta gastronómica y de restauración sin perder la calma de un vecindario apacible, centro de salud cercano para mayor comodidad diaria y un acceso rodado rápido para salir de la ciudad hacia las principales autovías y el aeropuerto. Además, está perfectamente conectada mediante metro (estación Àngel Guimerà) y múltiples líneas de autobús, contando con una infraestructura completa de colegios de gran prestigio y múltiples supermercados a un paso, lo que lo convierte en la ubicación ideal tanto para la vida cotidiana como para una inversión práctica e impecable.",
-      "suggestedTexts": {
-        "title": "Piso en Calle de Martí l'Humà, La Petxina, València",
-        "subtitle": null
-      },
-      "multimedia": {
-        "images": [
-          {
-            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwa1dwujd7UIdwYIPvejeoCjowvI9Zuoyw?Expires=1796245038&Signature=MEUCIHKkKlIejVclXfYnEW0jAHv7qK1fbRZKNvt4x7H02L~qAiEAq2yPa9YOI3zuShRz8xrofBDJqwd8uan1mFELRhEQd68_&Key-Pair-Id=K20EOYVFELHOX5",
-            "tag": "livingRoom",
-            "localizedName": null,
-            "multimediaId": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null,
-            "width": null,
-            "height": null
-          }
-        ],
-        "videos": [
-          {
-            "url": "https://st3v.idealista.com/09/d0/93/1494453859.mp4",
-            "thumbnail": "https://st3v.idealista.com/09/d0/93/1494453859.jpg",
-            "multimediaId": 1494453859,
-            "hasExternalVideoPlayer": false,
-            "isProfessionalVideo": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null
-          }
-        ],
-        "virtual3DTours": [
-          {
-            "url": "https://my.matterport.com/show/?m=Z6ESDJcQind&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwa1dwujd7UIdwYIPvejeoCjowvI9Zuoyw?Expires=1796245038&Signature=MEUCIHKkKlIejVclXfYnEW0jAHv7qK1fbRZKNvt4x7H02L~qAiEAq2yPa9YOI3zuShRz8xrofBDJqwd8uan1mFELRhEQd68_&Key-Pair-Id=K20EOYVFELHOX5",
-            "category": "3d",
-            "tourType": null,
-            "creationDate": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null
-          }
-        ],
-        "hasMultimediasMadeByIdealista": null,
-        "homestagings": [
-          {
-            "original": {
-              "multimediaId": 1483629696
-            },
-            "rendered": {
-              "multimediaId": 1495111192
-            }
-          }
-        ]
-      },
-      "contactInfo": {
-        "commercialName": "Engel & Völkers València",
-        "contactName": "Engel & Völkers València",
-        "userType": "professional",
-        "agencyLogo": "https://st3.idealista.com/37/c6/5f/engelvalencia.gif",
-        "contactMethod": "all",
-        "micrositeShortName": "engelvalencia",
-        "totalAds": 0,
-        "phone1": {
-          "phoneNumber": "960378736",
-          "formattedPhone": "960 37 87 36",
-          "prefix": "34",
-          "phoneNumberForMobileDialing": "+34960378736",
-          "nationalNumber": true
-        },
-        "phone2": null,
-        "needLoginForContact": false,
-        "needLoginForPhone": false
-      },
-      "hasVideo": true,
-      "hasPlan": true,
-      "has3DTour": true,
-      "has360": false,
-      "hasStaging": true,
-      "labels": [],
-      "highlight": {
-        "groupDescription": "Top+"
-      },
-      "ribbons": [],
-      "favourite": false,
-      "topHighlight": false,
-      "topPlus": true,
-      "topNewDevelopment": false,
-      "newDevelopmentHighlight": false,
-      "preferenceHighlight": false,
-      "urgentVisualHighlight": false,
-      "visualHighlight": false,
-      "isOnlineBookingActive": false,
-      "savedAd": {},
-      "notes": []
-    },
-    {
-      "propertyCode": "110413083",
-      "url": "https://www.idealista.com/inmueble/110413083/",
-      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7Uedz6bdz73dwYIeoCj93oGJSXI9Zuoyw?Expires=1796245038&Signature=MEQCIFUFkcKYLAFDJZcdf2IRGOZ6yEX7eKPQZ5p-5uuNeE5mAiB5JXRHdgS~WzIEhk6YFsf-0J~c~2T~TBW8kFaxBxv57g__&Key-Pair-Id=K20EOYVFELHOX5",
-      "externalReference": "W-04856A",
-      "numPhotos": 26,
-      "price": 1050000.0,
-      "priceInfo": {
-        "price": {
-          "amount": 1050000.0,
-          "currencySuffix": "€",
-          "priceDropInfo": null
-        }
-      },
-      "priceByArea": 6402.0,
-      "priceDropValue": null,
-      "priceDropPercentage": null,
-      "dropDate": null,
-      "propertyType": "flat",
-      "detailedType": {
-        "typology": "flat",
-        "subTypology": null
-      },
-      "operation": "sale",
-      "status": "good",
-      "newDevelopment": false,
-      "newDevelopmentFinished": null,
-      "newProperty": false,
-      "size": 164.0,
-      "rooms": 3,
-      "bathrooms": 3,
-      "floor": "1",
-      "exterior": true,
-      "hasLift": true,
-      "features": {
-        "hasSwimmingPool": false,
-        "hasTerrace": true,
-        "hasAirConditioning": true,
-        "hasBoxRoom": false,
-        "hasGarden": false
-      },
-      "parkingSpace": {
-        "hasParkingSpace": true,
-        "isParkingSpaceIncludedInPrice": true,
-        "parkingSpacePrice": null
-      },
-      "address": "Piso en Calle del Corazón de María, Prosperidad, Madrid",
-      "province": "Madrid",
-      "municipality": "Madrid",
-      "district": "Chamartín",
-      "neighborhood": "Prosperidad",
-      "country": "es",
-      "locationId": "0-EU-ES-28-07-001-079-05-002",
-      "latitude": 40.4438666,
-      "longitude": -3.6664272,
-      "showAddress": false,
-      "description": "Exclusiva vivienda reformada a estrenar con terraza en el corazón de Prosperidad Presentamos esta espectacular vivienda situada en Avenida de América, en el distrito de Chamartín, una de las zonas mejor comunicadas y con mayor demanda de Madrid. El inmueble se encuentra actualmente en proceso de reforma integral y se entregará completamente nuevo, listo para entrar a vivir. La vivienda dispone de un amplio salón-comedor con salida a una terraza soleada, tres dormitorios luminosos, un vestidor independiente, dos baños completos de diseño y un aseo de cortesía. La cocina es independiente y se entrega totalmente renovada. Además, la propiedad incluye una plaza de parking y un trastero independiente. Entre sus principales puntos fuertes destacan la reforma a estrenar con altos estándares de calidad y su orientación sur, que garantiza una excelente entrada de luz natural durante todo el día. La finca se encuentra en buen estado de conservación y cuenta con ascensor.  Se trata de una excelente oportunidad llave en mano en Chamartín: una vivienda amplia, exterior y muy luminosa, completamente renovada y con inmejorables conexiones, ideal para quienes desean estrenar piso en una de las zonas más consolidadas de Madrid sin asumir obras ni tiempos de espera. Las imágenes mostradas corresponden a renders del proyecto y el resultado final puede variar. Su ubicación es especialmente estratégica, junto al intercambiador de Avenida de América, con acceso inmediato a la M-30 y la A-2, y rodeada de colegios, comercios, servicios sanitarios y una variada oferta gastronómica. Ubicado en la prestigiosa zona de Prosperidad en Chamartín, Madrid, este exclusivo inmueble ofrece un estilo de vida de lujo en una de las áreas más codiciadas de la capital española. Chamartín es ideal para aquellos que buscan una combinación de modernidad y tradición, con fácil acceso a las mejores experiencias culturales y gastronómicas que Madrid tiene para ofrecer. Chamartín destaca por su ambiente tranquilo y sofisticado, ofreciendo un refugio sereno dentro del dinamismo de Madrid. Vivir aquí significa disfrutar de lo mejor de ambos mundos: la tranquilidad de un barrio residencial con la vibrante vida de la ciudad a un paso. Este enclave es una invitación a descubrir un estilo de vida sin igual, donde cada día se convierte en una experiencia única.",
-      "suggestedTexts": {
-        "title": "Piso en Calle del Corazón de María, Prosperidad, Madrid",
-        "subtitle": null
-      },
-      "multimedia": {
-        "images": [
-          {
-            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7Uedz6bdz73dwYIeoCj93oGJSXI9Zuoyw?Expires=1796245038&Signature=MEUCIQDdqXQV4nXqYdQw4yVQPvfOTAmNnSYDQDmUAHCwA4KUxQIgd8FE4PhOQo5YIC59AGgSI4lYInOvHO25NcT2mXvAgQM_&Key-Pair-Id=K20EOYVFELHOX5",
-            "tag": "livingRoom",
-            "localizedName": null,
-            "multimediaId": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null,
-            "width": null,
-            "height": null
-          }
-        ],
-        "videos": [
-          {
-            "url": "https://st3v.idealista.com/9f/2f/5d/1447327461.mp4",
-            "thumbnail": "https://st3v.idealista.com/9f/2f/5d/1447327461.jpg",
-            "multimediaId": 1447327461,
-            "hasExternalVideoPlayer": false,
-            "isProfessionalVideo": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null
-          }
-        ],
-        "virtual3DTours": [
-          {
-            "url": "https://my.matterport.com/show/?m=enzC5my4Vji&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7Uedz6bdz73dwYIeoCj93oGJSXI9Zuoyw?Expires=1796245038&Signature=MEUCIQDdqXQV4nXqYdQw4yVQPvfOTAmNnSYDQDmUAHCwA4KUxQIgd8FE4PhOQo5YIC59AGgSI4lYInOvHO25NcT2mXvAgQM_&Key-Pair-Id=K20EOYVFELHOX5",
-            "category": "3d",
-            "tourType": null,
-            "creationDate": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null
-          }
-        ],
-        "hasMultimediasMadeByIdealista": null,
-        "homestagings": [
-          {
-            "original": {
-              "multimediaId": 1429632137
-            },
-            "rendered": {
-              "multimediaId": 1496964052
-            }
-          }
-        ]
-      },
-      "contactInfo": {
-        "commercialName": "Engel & Völkers Madrid",
-        "contactName": "Engel & Völkers Madrid MMC",
-        "userType": "professional",
-        "agencyLogo": "https://st3.idealista.com/56/f1/09/engel-volkers-madrid.gif",
-        "contactMethod": "all",
-        "micrositeShortName": "engel-volkers-madrid",
-        "totalAds": 0,
-        "phone1": {
-          "phoneNumber": "919386811",
-          "formattedPhone": "919 38 68 11",
-          "prefix": "34",
-          "phoneNumberForMobileDialing": "+34919386811",
-          "nationalNumber": true
-        },
-        "phone2": null,
-        "needLoginForContact": false,
-        "needLoginForPhone": false
-      },
-      "hasVideo": true,
-      "hasPlan": true,
-      "has3DTour": true,
-      "has360": false,
-      "hasStaging": true,
-      "labels": [],
-      "highlight": {
-        "groupDescription": "Top+"
-      },
-      "ribbons": [],
-      "favourite": false,
-      "topHighlight": false,
-      "topPlus": true,
-      "topNewDevelopment": false,
-      "newDevelopmentHighlight": false,
-      "preferenceHighlight": false,
-      "urgentVisualHighlight": false,
-      "visualHighlight": false,
-      "luxuryVisibility": "PUBLIC",
-      "isOnlineBookingActive": false,
-      "savedAd": {},
-      "notes": []
-    },
-    {
       "propertyCode": "111379612",
       "url": "https://www.idealista.com/inmueble/111379612/",
-      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7UMd_ejdz4GdwYI9wijeggMDAbI9Zuoyw?Expires=1796245038&Signature=MEUCIDfqRuykFljjCeCfOylHBJgyZoGgsKiLzcl2JEOnsghHAiEAiOWlh365z6SCqme5MPaNOpmKTLGjurbw0WXZPsN0nWo_&Key-Pair-Id=K20EOYVFELHOX5",
+      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7UMd_ejdz4GdwYI9wijeggMDAbI9Zuoyw?Expires=1796256580&Signature=MEUCIQC-Ub4Khwn1zX0dI~MAUyx8--6OsW6oSkeUFeJHrJAgDwIgGoDnjoA3Tz8a2Jh-yZzjJfxyNcUJxkl8GTxRvWmUOKk_&Key-Pair-Id=K20EOYVFELHOX5",
       "externalReference": "W-049Q33",
       "numPhotos": 29,
       "price": 990000.0,
@@ -1034,7 +739,7 @@
       "multimedia": {
         "images": [
           {
-            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7UMd_ejdz4GdwYI9wijeggMDAbI9Zuoyw?Expires=1796245038&Signature=MEUCIQDCs4sDg8YL0-FLvmMZ-HpfodKPn835uJ6ulrMtKK-b4QIgWDQVDIHWgktPGw2CEocP93T1MiofFF2XjoTrMWLu4qA_&Key-Pair-Id=K20EOYVFELHOX5",
+            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7UMd_ejdz4GdwYI9wijeggMDAbI9Zuoyw?Expires=1796256580&Signature=MEYCIQD~3-NQQ32bTUm7LabaB7Kd0OmX1fXnm1BsuIKCmnjUsQIhALX6zX-Qc5b~UGmvy6KhZzkUrJnoKfFJKsVwu7gmL9yg&Key-Pair-Id=K20EOYVFELHOX5",
             "tag": "unknown",
             "localizedName": null,
             "multimediaId": null,
@@ -1058,7 +763,7 @@
         "virtual3DTours": [
           {
             "url": "https://my.matterport.com/show/?m=w5DE57HZ93U&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7UMd_ejdz4GdwYI9wijeggMDAbI9Zuoyw?Expires=1796245038&Signature=MEUCIQDCs4sDg8YL0-FLvmMZ-HpfodKPn835uJ6ulrMtKK-b4QIgWDQVDIHWgktPGw2CEocP93T1MiofFF2XjoTrMWLu4qA_&Key-Pair-Id=K20EOYVFELHOX5",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7UMd_ejdz4GdwYI9wijeggMDAbI9Zuoyw?Expires=1796256580&Signature=MEYCIQD~3-NQQ32bTUm7LabaB7Kd0OmX1fXnm1BsuIKCmnjUsQIhALX6zX-Qc5b~UGmvy6KhZzkUrJnoKfFJKsVwu7gmL9yg&Key-Pair-Id=K20EOYVFELHOX5",
             "category": "3d",
             "tourType": null,
             "creationDate": null,
@@ -1128,154 +833,9 @@
       "notes": []
     },
     {
-      "propertyCode": "111926763",
-      "url": "https://www.idealista.com/inmueble/111926763/",
-      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwjadwb3d6MMdwYIDHqAPiV6JffI9Zuoyw?Expires=1796245038&Signature=MEQCIE~~2lXPafUe-LrE9iUgci3yA~RB-C5R9LjVkTuG4~gWAiBnlZKZaxu41TTGqYWXK3J~lkDtdcrzf7QqNe~vYq5v5g__&Key-Pair-Id=K20EOYVFELHOX5",
-      "externalReference": "W-049RBT",
-      "numPhotos": 29,
-      "price": 895000.0,
-      "priceInfo": {
-        "price": {
-          "amount": 895000.0,
-          "currencySuffix": "€",
-          "priceDropInfo": null
-        }
-      },
-      "priceByArea": 9944.0,
-      "priceDropValue": null,
-      "priceDropPercentage": null,
-      "dropDate": null,
-      "propertyType": "penthouse",
-      "detailedType": {
-        "typology": "flat",
-        "subTypology": "penthouse"
-      },
-      "operation": "sale",
-      "status": "good",
-      "newDevelopment": false,
-      "newDevelopmentFinished": null,
-      "newProperty": false,
-      "size": 90.0,
-      "rooms": 4,
-      "bathrooms": 1,
-      "floor": "6",
-      "exterior": true,
-      "hasLift": true,
-      "features": {
-        "hasSwimmingPool": false,
-        "hasTerrace": true,
-        "hasAirConditioning": true,
-        "hasBoxRoom": false,
-        "hasGarden": false
-      },
-      "parkingSpace": null,
-      "address": "Ático en Calle de Andrés Mellado, Gaztambide, Madrid",
-      "province": "Madrid",
-      "municipality": "Madrid",
-      "district": "Chamberí",
-      "neighborhood": "Gaztambide",
-      "country": "es",
-      "locationId": "0-EU-ES-28-07-001-079-07-001",
-      "latitude": 40.4343472,
-      "longitude": -3.7157152,
-      "showAddress": false,
-      "description": "Ático con terraza en Chamberí Engel & Völkers tiene el placer de presentarles este maravilloso ático con dos terrazas, ubicado en el preciado distrito de Chamberí, barrio Gaztambide, cerca de las calles Princesa, Alberto Aguilera y Cea Bermúdez, a un paso del intercambiador de Moncloa y Parque del Oeste. Se trata de la sexta planta de un edificio de los años 20 con barreras arquitectónicas salvadas mediante cómoda rampa en el portal y ascensor que llega a planta. La vivienda, de aproximadamente 70 metros cuadrados útiles según plano, tiene una luz fantástica en todas sus estancias. En su distribución actual dispone de 4 dormitorios, cocina independiente, baño y salón con salida a una fantástica terraza de 10 metros cuadrados con orientación Este y Sur que la convierten en un espacio muy valorado para disfrutar todo el año. Además, dos de los dormitorios son exteriores y desde uno de ellos se accede a otra terraza de aproximadamente 2 metros cuadrados. Destacar que todas las estancias disponen de luz y ventilación natural. En definitiva, un producto difícil de encontrar: un piso con terraza cuadrada, techos altos y excelentes posibilidades de actualización o reforma para conseguir la vivienda deseada. Una oportunidad única tanto para ser el hogar de una familia o bien para inversión gracias a la gran demanda de alquiler en la zona con prestigiosas universidades y centros hospitalarios. Contacte con nosotros para más información. Esta magnífica propiedad se encuentra en Gaztambide, uno de los seis barrios que conforman el valorado y céntrico distrito de Chamberí, delimitado por las conocidas calles Alberto Aguilera, Princesa, Isaac Peral, Cea Bermúdez y Blasco de Garay. Se trata de un barrio con abundantes tiendas y todo tipo de servicios, donde conviven el comercio de proximidad con las grandes superficies como Zara y El Corte Inglés. Cuenta con una amplia oferta en restauración y ocio en el entorno inmediato, como los Teatros del Canal. Respecto a zonas verdes, a muy poca distancia tenemos el Parque de Santander y el Parque del Oeste (zona verde emblemática de Madrid que termina en el Templo de Debod junto a la Plaza de España). Su completa red de transportes públicos incluye las estaciones de metro Islas Filipinas y Argüelles (cerca también el metro Canal), diversas paradas de autobús y el intercambiador de Moncloa. Cabe destacar su rápido acceso a la A-6 y M-30. En el campo de las dotaciones, existe una amplia oferta en infraestructura educacional, ya que la zona cuenta con escuelas infantiles, colegios y universidades. En cuanto a infraestructura sanitaria, encontramos la Fundación Jiménez Díaz y el Hospital Clínico.",
-      "suggestedTexts": {
-        "title": "Ático en Calle de Andrés Mellado, Gaztambide, Madrid",
-        "subtitle": null
-      },
-      "multimedia": {
-        "images": [
-          {
-            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwjadwb3d6MMdwYIDHqAPiV6JffI9Zuoyw?Expires=1796245038&Signature=MEUCIEHbHRaQ1FapOZuUHfk0PbYXbntydyvm6cPNpDyqztOMAiEAjl7WCIeP4K1GGGhJar3ixHvACUEvd~U7nSpFEkVeXIQ_&Key-Pair-Id=K20EOYVFELHOX5",
-            "tag": "unknown",
-            "localizedName": null,
-            "multimediaId": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null,
-            "width": null,
-            "height": null
-          }
-        ],
-        "videos": [
-          {
-            "url": "https://st3v.idealista.com/1b/25/c6/1471511690.mp4",
-            "thumbnail": "https://st3v.idealista.com/1b/25/c6/1471511690.jpg",
-            "multimediaId": 1471511690,
-            "hasExternalVideoPlayer": false,
-            "isProfessionalVideo": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null
-          }
-        ],
-        "virtual3DTours": [
-          {
-            "url": "https://my.matterport.com/show/?m=oDbAUy7JjWm&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwjadwb3d6MMdwYIDHqAPiV6JffI9Zuoyw?Expires=1796245038&Signature=MEUCIEHbHRaQ1FapOZuUHfk0PbYXbntydyvm6cPNpDyqztOMAiEAjl7WCIeP4K1GGGhJar3ixHvACUEvd~U7nSpFEkVeXIQ_&Key-Pair-Id=K20EOYVFELHOX5",
-            "category": "3d",
-            "tourType": null,
-            "creationDate": null,
-            "deeplinkUrl": null,
-            "madeByIdealista": null
-          }
-        ],
-        "hasMultimediasMadeByIdealista": null,
-        "homestagings": [
-          {
-            "original": {
-              "multimediaId": 1463646873
-            },
-            "rendered": {
-              "multimediaId": 1467936406
-            }
-          }
-        ]
-      },
-      "contactInfo": {
-        "commercialName": "Engel & Völkers Madrid",
-        "contactName": "Engel & Völkers Madrid MMC",
-        "userType": "professional",
-        "agencyLogo": "https://st3.idealista.com/56/f1/09/engel-volkers-madrid.gif",
-        "contactMethod": "all",
-        "micrositeShortName": "engel-volkers-madrid",
-        "totalAds": 0,
-        "phone1": {
-          "phoneNumber": "919386811",
-          "formattedPhone": "919 38 68 11",
-          "prefix": "34",
-          "phoneNumberForMobileDialing": "+34919386811",
-          "nationalNumber": true
-        },
-        "phone2": null,
-        "needLoginForContact": false,
-        "needLoginForPhone": false
-      },
-      "hasVideo": true,
-      "hasPlan": true,
-      "has3DTour": true,
-      "has360": false,
-      "hasStaging": true,
-      "labels": [],
-      "highlight": {
-        "groupDescription": "Top+"
-      },
-      "ribbons": [],
-      "favourite": false,
-      "topHighlight": false,
-      "topPlus": true,
-      "topNewDevelopment": false,
-      "newDevelopmentHighlight": false,
-      "preferenceHighlight": false,
-      "urgentVisualHighlight": false,
-      "visualHighlight": false,
-      "isOnlineBookingActive": false,
-      "savedAd": {},
-      "notes": []
-    },
-    {
       "propertyCode": "112889130",
       "url": "https://www.idealista.com/inmueble/112889130/",
-      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6gldwt6d7V6dwYIPgyjJQw-CHrI9Zuoyw?Expires=1796245038&Signature=MEQCIGXvfLJfU5ipdcRKtLx-9kcZzjg5ZligKzZF92wXkU55AiBtF8KbQrY0MeFFA2bfAnIq1ynbstXkD~C8o89FkFdVLg__&Key-Pair-Id=K20EOYVFELHOX5",
+      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6gldwt6d7V6dwYIPgyjJQw-CHrI9Zuoyw?Expires=1796256580&Signature=MEUCIQCs5wDbl3Nhdn~bT-4uNBZmntGLHGr06KppFj8-p9bwGAIgLGWYCOuqCPM2Z6l50h0SZfpMsC2Vl2o~MfVSs~sIPSQ_&Key-Pair-Id=K20EOYVFELHOX5",
       "externalReference": "W-049WYD",
       "numPhotos": 37,
       "price": 998000.0,
@@ -1336,7 +896,7 @@
       "multimedia": {
         "images": [
           {
-            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6gldwt6d7V6dwYIPgyjJQw-CHrI9Zuoyw?Expires=1796245038&Signature=MEUCIFt~2rhG49EFNpir-udCX6YuuVYCa5iQtiucTe-xv8N9AiEA-mcDKuLWYez9lqYBNck6oc6nOPYNV9fBTR2Fj-otGOY_&Key-Pair-Id=K20EOYVFELHOX5",
+            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6gldwt6d7V6dwYIPgyjJQw-CHrI9Zuoyw?Expires=1796256580&Signature=MEUCIQCkxPXAaS3r3bpVvES7jBEdzXHGL6iDJmBlgWOifdBCbQIgAe2S~0lmyvUZdrqEibyYA-OXqqS~4o9nGg0IIJNDWaY_&Key-Pair-Id=K20EOYVFELHOX5",
             "tag": "room",
             "localizedName": null,
             "multimediaId": null,
@@ -1369,7 +929,7 @@
         "virtual3DTours": [
           {
             "url": "https://my.matterport.com/show/?m=1SRDbcV2AXe&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6gldwt6d7V6dwYIPgyjJQw-CHrI9Zuoyw?Expires=1796245038&Signature=MEUCIFt~2rhG49EFNpir-udCX6YuuVYCa5iQtiucTe-xv8N9AiEA-mcDKuLWYez9lqYBNck6oc6nOPYNV9fBTR2Fj-otGOY_&Key-Pair-Id=K20EOYVFELHOX5",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd6gldwt6d7V6dwYIPgyjJQw-CHrI9Zuoyw?Expires=1796256580&Signature=MEUCIQCkxPXAaS3r3bpVvES7jBEdzXHGL6iDJmBlgWOifdBCbQIgAe2S~0lmyvUZdrqEibyYA-OXqqS~4o9nGg0IIJNDWaY_&Key-Pair-Id=K20EOYVFELHOX5",
             "category": "3d",
             "tourType": null,
             "creationDate": null,
@@ -1433,7 +993,7 @@
     {
       "propertyCode": "101708306",
       "url": "https://www.idealista.com/inmueble/101708306/",
-      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3oGdwaAdwjadwYIJXoLeggGPgbI9Zuoyw?Expires=1796245038&Signature=MEUCIB0tgE~1Ix4VZCDup~VF0hHhb2A-1vfGtgBEPIJ4qnSXAiEA8eG6haV2DPkAm7MDg4xvHiPuDW~tKu-HBGILndhy6cE_&Key-Pair-Id=K20EOYVFELHOX5",
+      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3oGdwaAdwjadwYIJXoLeggGPgbI9Zuoyw?Expires=1796256580&Signature=MEUCICe9npvnNmFJ3voa7kzQvd6tkYQQlGbH8~Tyv3CM4I2eAiEAgc4Biz~UHEXzZL5kFGVvNdw7hDe1V74SejWHKanaX-4_&Key-Pair-Id=K20EOYVFELHOX5",
       "externalReference": "W-02S2YH",
       "numPhotos": 69,
       "price": 2700000.0,
@@ -1490,7 +1050,7 @@
       "multimedia": {
         "images": [
           {
-            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3oGdwaAdwjadwYIJXoLeggGPgbI9Zuoyw?Expires=1796245038&Signature=MEUCIEYuj-0AhYPLCgO-StEio8bzFu19aYVizafgyjMQJ8amAiEA7FR9WYAc1g7ZmrBF62d2RvFkjn0zfSlfmkvxLPXp5-A_&Key-Pair-Id=K20EOYVFELHOX5",
+            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3oGdwaAdwjadwYIJXoLeggGPgbI9Zuoyw?Expires=1796256580&Signature=MEQCIC-c0yES7k5WPzE93~WQkuGCDcvTke0un8Ke-zsJ3KMhAiAPP0ieQwIbW5eq9X3RAWmbkiROJGa0SLfcyM5WWywEaA__&Key-Pair-Id=K20EOYVFELHOX5",
             "tag": "livingRoom",
             "localizedName": null,
             "multimediaId": null,
@@ -1541,7 +1101,7 @@
         "virtual3DTours": [
           {
             "url": "https://my.matterport.com/show/?m=vdXbBM29jyp&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3oGdwaAdwjadwYIJXoLeggGPgbI9Zuoyw?Expires=1796245038&Signature=MEUCIEYuj-0AhYPLCgO-StEio8bzFu19aYVizafgyjMQJ8amAiEA7FR9WYAc1g7ZmrBF62d2RvFkjn0zfSlfmkvxLPXp5-A_&Key-Pair-Id=K20EOYVFELHOX5",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3oGdwaAdwjadwYIJXoLeggGPgbI9Zuoyw?Expires=1796256580&Signature=MEQCIC-c0yES7k5WPzE93~WQkuGCDcvTke0un8Ke-zsJ3KMhAiAPP0ieQwIbW5eq9X3RAWmbkiROJGa0SLfcyM5WWywEaA__&Key-Pair-Id=K20EOYVFELHOX5",
             "category": "3d",
             "tourType": null,
             "creationDate": null,
@@ -1550,7 +1110,7 @@
           },
           {
             "url": "https://my.matterport.com/show/?m=gQ3epcfVfiu&lang=es",
-            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3oGdwaAdwjadwYIJXoLeggGPgbI9Zuoyw?Expires=1796245038&Signature=MEUCIEYuj-0AhYPLCgO-StEio8bzFu19aYVizafgyjMQJ8amAiEA7FR9WYAc1g7ZmrBF62d2RvFkjn0zfSlfmkvxLPXp5-A_&Key-Pair-Id=K20EOYVFELHOX5",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd3oGdwaAdwjadwYIJXoLeggGPgbI9Zuoyw?Expires=1796256580&Signature=MEQCIC-c0yES7k5WPzE93~WQkuGCDcvTke0un8Ke-zsJ3KMhAiAPP0ieQwIbW5eq9X3RAWmbkiROJGa0SLfcyM5WWywEaA__&Key-Pair-Id=K20EOYVFELHOX5",
             "category": "360",
             "tourType": null,
             "creationDate": null,
@@ -1600,6 +1160,451 @@
           "text": "Lujo"
         }
       ],
+      "highlight": {
+        "groupDescription": "Top+"
+      },
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": true,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "luxuryVisibility": "PUBLIC",
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "108505570",
+      "url": "https://www.idealista.com/inmueble/108505570/",
+      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd4ALd4B6dwx6dwb3CKOAJQg-CCXI9Zuoyw?Expires=1796256580&Signature=MEUCICF3m9iklHKaCeh7n2lo~tPREExP5DazXQTN97v7WW74AiEAy-S~z9dioYXyv5EWLsSV4~RHYwPsaFEyZWw51BAZQ~I_&Key-Pair-Id=K20EOYVFELHOX5",
+      "externalReference": "W-02XQXM",
+      "numPhotos": 28,
+      "price": 1800000.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1800000.0,
+          "currencySuffix": "€",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 11392.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "penthouse",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": "penthouse"
+      },
+      "operation": "sale",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 158.0,
+      "rooms": 3,
+      "bathrooms": 2,
+      "floor": "8",
+      "exterior": true,
+      "hasLift": true,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": true,
+        "hasAirConditioning": true,
+        "hasBoxRoom": true,
+        "hasGarden": false
+      },
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Ático en Calle de Manuel González Longoria, Trafalgar, Madrid",
+      "province": "Madrid",
+      "municipality": "Madrid",
+      "district": "Chamberí",
+      "neighborhood": "Trafalgar",
+      "country": "es",
+      "locationId": "0-EU-ES-28-07-001-079-07-003",
+      "latitude": 40.4290263,
+      "longitude": -3.6978628,
+      "showAddress": false,
+      "description": "Magnífico ático con garaje junto a Alonso Martínez Engel & Völkers les ofrece este magnífico ático con terraza y amplia plaza de garaje en finca, ubicado a escasos metros de la Plaza de Alonso Martínez, donde se juntan tres de los barrios más prestigiosos de Madrid; Almagro, Justicia y Trafalgar. Este elegante espacio, con una superficie de 158 metros cuadrados construidos, está para actualizar y actualmente su distribución es bastante moderna. Construido en 1991 y mantenido en condiciones óptimas, ofrece tres amplias habitaciones y dos baños, diseñados para el confort y la elegancia. Esta propiedad se distingue por su amplia terraza de aproximadamente 20 metros cuadrados, abierta al salón comedor y por la luz natural y vistas abiertas en todas las estancias. La finca en perfecto estado con la ITE/IEE favorable, dispone de portero y amplia plaza de garaje en finca de 60 metros cuadrados catastrales incluida en el precio. Es un magnífico producto tanto como hogar familiar como para inversión, dada la gran rentabilidad de la zona en alquiler. La propiedad está situada en la zona de Trafalgar más cercana a los prestigiosos barrios de Almagro y Justicia, a pocos metros de la popular plaza de Alonso Martínez. Zona en la que hoy podemos disfrutar de bellos edificios singulares de finales del siglo XIX y principios del XX, creados por arquitectos de renombre como Eduardo Reynals, Joaquín Saldaña, Antonio Palacios, Martínez Zapata, característicos de la alta Burguesía y la aristocracia que vivió aquí en otros tiempos. El edificio está en perfecto estado y las vistas son despejadas a los edificios clásicos más bellos de Trafalgar. La amplia red de transporte público, el rápido acceso a la autovía A6 y a la Castellana y todos los servicios de la zona, completan el valor de esta propiedad haciéndola irresistible. Este prestigioso barrio cuenta con todo tipo de tiendas de proximidad y mercado de abastos, así como una buena dotación de otros servicios, tanto educativos públicos, privados y concertados, así como centros sanitarios y hospitalarios, espacios culturales, museos, teatros, entre otros, sin olvidar la magnífica oferta gastronómica a través de los innumerables restaurantes y bares de moda de Madrid establecidos en sus calles.",
+      "suggestedTexts": {
+        "title": "Ático en Calle de Manuel González Longoria, Trafalgar, Madrid",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd4ALd4B6dwx6dwb3CKOAJQg-CCXI9Zuoyw?Expires=1796256580&Signature=MEYCIQCUQ9JOHaJHvEO1LXmXtAY0ufMXaEEjG9dI3Id7J5fFegIhAJxQ~067yRngxyUBfy1BkdJAte5ZaBpdGpKdg~NigJQM&Key-Pair-Id=K20EOYVFELHOX5",
+            "tag": "terrace",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://st3v.idealista.com/9e/20/21/1349811343.mp4",
+            "thumbnail": "https://st3v.idealista.com/9e/20/21/1349811343.jpg",
+            "multimediaId": 1349811343,
+            "hasExternalVideoPlayer": false,
+            "isProfessionalVideo": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null
+          }
+        ],
+        "virtual3DTours": [
+          {
+            "url": "https://my.matterport.com/show/?m=GAFvkBFGTnv&lang=es",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd4ALd4B6dwx6dwb3CKOAJQg-CCXI9Zuoyw?Expires=1796256580&Signature=MEYCIQCUQ9JOHaJHvEO1LXmXtAY0ufMXaEEjG9dI3Id7J5fFegIhAJxQ~067yRngxyUBfy1BkdJAte5ZaBpdGpKdg~NigJQM&Key-Pair-Id=K20EOYVFELHOX5",
+            "category": "3d",
+            "tourType": null,
+            "creationDate": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null
+          }
+        ],
+        "hasMultimediasMadeByIdealista": null,
+        "homestagings": [
+          {
+            "original": {
+              "multimediaId": 1346904845
+            },
+            "rendered": {
+              "multimediaId": 1348339123
+            }
+          }
+        ]
+      },
+      "contactInfo": {
+        "commercialName": "Engel & Völkers Madrid",
+        "contactName": "Engel & Völkers Madrid MMC",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.com/56/f1/09/engel-volkers-madrid.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "engel-volkers-madrid",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "919386811",
+          "formattedPhone": "919 38 68 11",
+          "prefix": "34",
+          "phoneNumberForMobileDialing": "+34919386811",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": true,
+      "hasPlan": true,
+      "has3DTour": true,
+      "has360": false,
+      "hasStaging": true,
+      "labels": [],
+      "highlight": {
+        "groupDescription": "Top+"
+      },
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": true,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "luxuryVisibility": "PUBLIC",
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "111926763",
+      "url": "https://www.idealista.com/inmueble/111926763/",
+      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwjadwb3d6MMdwYIDHqAPiV6JffI9Zuoyw?Expires=1796256580&Signature=MEUCIQDkSu5V4Zj0f-W3TkSA6zaMgPCmgxmpeFglIia4Mk0eIwIgDbb4gDWI9Y4eXWAAarQhTROt3bImqGhkd-EkX9QTiII_&Key-Pair-Id=K20EOYVFELHOX5",
+      "externalReference": "W-049RBT",
+      "numPhotos": 29,
+      "price": 895000.0,
+      "priceInfo": {
+        "price": {
+          "amount": 895000.0,
+          "currencySuffix": "€",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 9944.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "penthouse",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": "penthouse"
+      },
+      "operation": "sale",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 90.0,
+      "rooms": 4,
+      "bathrooms": 1,
+      "floor": "6",
+      "exterior": true,
+      "hasLift": true,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": true,
+        "hasAirConditioning": true,
+        "hasBoxRoom": false,
+        "hasGarden": false
+      },
+      "parkingSpace": null,
+      "address": "Ático en Calle de Andrés Mellado, Gaztambide, Madrid",
+      "province": "Madrid",
+      "municipality": "Madrid",
+      "district": "Chamberí",
+      "neighborhood": "Gaztambide",
+      "country": "es",
+      "locationId": "0-EU-ES-28-07-001-079-07-001",
+      "latitude": 40.4343472,
+      "longitude": -3.7157152,
+      "showAddress": false,
+      "description": "Ático con terraza en Chamberí Engel & Völkers tiene el placer de presentarles este maravilloso ático con dos terrazas, ubicado en el preciado distrito de Chamberí, barrio Gaztambide, cerca de las calles Princesa, Alberto Aguilera y Cea Bermúdez, a un paso del intercambiador de Moncloa y Parque del Oeste. Se trata de la sexta planta de un edificio de los años 20 con barreras arquitectónicas salvadas mediante cómoda rampa en el portal y ascensor que llega a planta. La vivienda, de aproximadamente 70 metros cuadrados útiles según plano, tiene una luz fantástica en todas sus estancias. En su distribución actual dispone de 4 dormitorios, cocina independiente, baño y salón con salida a una fantástica terraza de 10 metros cuadrados con orientación Este y Sur que la convierten en un espacio muy valorado para disfrutar todo el año. Además, dos de los dormitorios son exteriores y desde uno de ellos se accede a otra terraza de aproximadamente 2 metros cuadrados. Destacar que todas las estancias disponen de luz y ventilación natural. En definitiva, un producto difícil de encontrar: un piso con terraza cuadrada, techos altos y excelentes posibilidades de actualización o reforma para conseguir la vivienda deseada. Una oportunidad única tanto para ser el hogar de una familia o bien para inversión gracias a la gran demanda de alquiler en la zona con prestigiosas universidades y centros hospitalarios. Contacte con nosotros para más información. Esta magnífica propiedad se encuentra en Gaztambide, uno de los seis barrios que conforman el valorado y céntrico distrito de Chamberí, delimitado por las conocidas calles Alberto Aguilera, Princesa, Isaac Peral, Cea Bermúdez y Blasco de Garay. Se trata de un barrio con abundantes tiendas y todo tipo de servicios, donde conviven el comercio de proximidad con las grandes superficies como Zara y El Corte Inglés. Cuenta con una amplia oferta en restauración y ocio en el entorno inmediato, como los Teatros del Canal. Respecto a zonas verdes, a muy poca distancia tenemos el Parque de Santander y el Parque del Oeste (zona verde emblemática de Madrid que termina en el Templo de Debod junto a la Plaza de España). Su completa red de transportes públicos incluye las estaciones de metro Islas Filipinas y Argüelles (cerca también el metro Canal), diversas paradas de autobús y el intercambiador de Moncloa. Cabe destacar su rápido acceso a la A-6 y M-30. En el campo de las dotaciones, existe una amplia oferta en infraestructura educacional, ya que la zona cuenta con escuelas infantiles, colegios y universidades. En cuanto a infraestructura sanitaria, encontramos la Fundación Jiménez Díaz y el Hospital Clínico.",
+      "suggestedTexts": {
+        "title": "Ático en Calle de Andrés Mellado, Gaztambide, Madrid",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwjadwb3d6MMdwYIDHqAPiV6JffI9Zuoyw?Expires=1796256580&Signature=MEYCIQDnxcMQfmHDYPYx9HDATwgmfd~GuAPeBrN9PoUlZgo6CgIhAL~wAObginEtTS-rmWFNAzOOZTkoqsK-WaM4yjrQuuno&Key-Pair-Id=K20EOYVFELHOX5",
+            "tag": "unknown",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://st3v.idealista.com/1b/25/c6/1471511690.mp4",
+            "thumbnail": "https://st3v.idealista.com/1b/25/c6/1471511690.jpg",
+            "multimediaId": 1471511690,
+            "hasExternalVideoPlayer": false,
+            "isProfessionalVideo": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null
+          }
+        ],
+        "virtual3DTours": [
+          {
+            "url": "https://my.matterport.com/show/?m=oDbAUy7JjWm&lang=es",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGY-ndqtd3fIzjn3dwgl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBdwjadwb3d6MMdwYIDHqAPiV6JffI9Zuoyw?Expires=1796256580&Signature=MEYCIQDnxcMQfmHDYPYx9HDATwgmfd~GuAPeBrN9PoUlZgo6CgIhAL~wAObginEtTS-rmWFNAzOOZTkoqsK-WaM4yjrQuuno&Key-Pair-Id=K20EOYVFELHOX5",
+            "category": "3d",
+            "tourType": null,
+            "creationDate": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null
+          }
+        ],
+        "hasMultimediasMadeByIdealista": null,
+        "homestagings": [
+          {
+            "original": {
+              "multimediaId": 1463646873
+            },
+            "rendered": {
+              "multimediaId": 1467936406
+            }
+          }
+        ]
+      },
+      "contactInfo": {
+        "commercialName": "Engel & Völkers Madrid",
+        "contactName": "Engel & Völkers Madrid MMC",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.com/56/f1/09/engel-volkers-madrid.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "engel-volkers-madrid",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "919386811",
+          "formattedPhone": "919 38 68 11",
+          "prefix": "34",
+          "phoneNumberForMobileDialing": "+34919386811",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": true,
+      "hasPlan": true,
+      "has3DTour": true,
+      "has360": false,
+      "hasStaging": true,
+      "labels": [],
+      "highlight": {
+        "groupDescription": "Top+"
+      },
+      "ribbons": [],
+      "favourite": false,
+      "topHighlight": false,
+      "topPlus": true,
+      "topNewDevelopment": false,
+      "newDevelopmentHighlight": false,
+      "preferenceHighlight": false,
+      "urgentVisualHighlight": false,
+      "visualHighlight": false,
+      "isOnlineBookingActive": false,
+      "savedAd": {},
+      "notes": []
+    },
+    {
+      "propertyCode": "110413083",
+      "url": "https://www.idealista.com/inmueble/110413083/",
+      "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7Uedz6bdz73dwYIeoCj93oGJSXI9Zuoyw?Expires=1796256580&Signature=MEUCIQCVdV~4bHGHhjF8E1-LyTJVEbC4jXIvJL8tvS7PWbzeJwIgWI7IgL1fhJXqTKm0ItMTP6XCh~zI3NZVvwi2ndG0vQA_&Key-Pair-Id=K20EOYVFELHOX5",
+      "externalReference": "W-04856A",
+      "numPhotos": 26,
+      "price": 1050000.0,
+      "priceInfo": {
+        "price": {
+          "amount": 1050000.0,
+          "currencySuffix": "€",
+          "priceDropInfo": null
+        }
+      },
+      "priceByArea": 6402.0,
+      "priceDropValue": null,
+      "priceDropPercentage": null,
+      "dropDate": null,
+      "propertyType": "flat",
+      "detailedType": {
+        "typology": "flat",
+        "subTypology": null
+      },
+      "operation": "sale",
+      "status": "good",
+      "newDevelopment": false,
+      "newDevelopmentFinished": null,
+      "newProperty": false,
+      "size": 164.0,
+      "rooms": 3,
+      "bathrooms": 3,
+      "floor": "1",
+      "exterior": true,
+      "hasLift": true,
+      "features": {
+        "hasSwimmingPool": false,
+        "hasTerrace": true,
+        "hasAirConditioning": true,
+        "hasBoxRoom": false,
+        "hasGarden": false
+      },
+      "parkingSpace": {
+        "hasParkingSpace": true,
+        "isParkingSpaceIncludedInPrice": true,
+        "parkingSpacePrice": null
+      },
+      "address": "Piso en Calle del Corazón de María, Prosperidad, Madrid",
+      "province": "Madrid",
+      "municipality": "Madrid",
+      "district": "Chamartín",
+      "neighborhood": "Prosperidad",
+      "country": "es",
+      "locationId": "0-EU-ES-28-07-001-079-05-002",
+      "latitude": 40.4438666,
+      "longitude": -3.6664272,
+      "showAddress": false,
+      "description": "Exclusiva vivienda reformada a estrenar con terraza en el corazón de Prosperidad Presentamos esta espectacular vivienda situada en Avenida de América, en el distrito de Chamartín, una de las zonas mejor comunicadas y con mayor demanda de Madrid. El inmueble se encuentra actualmente en proceso de reforma integral y se entregará completamente nuevo, listo para entrar a vivir. La vivienda dispone de un amplio salón-comedor con salida a una terraza soleada, tres dormitorios luminosos, un vestidor independiente, dos baños completos de diseño y un aseo de cortesía. La cocina es independiente y se entrega totalmente renovada. Además, la propiedad incluye una plaza de parking y un trastero independiente. Entre sus principales puntos fuertes destacan la reforma a estrenar con altos estándares de calidad y su orientación sur, que garantiza una excelente entrada de luz natural durante todo el día. La finca se encuentra en buen estado de conservación y cuenta con ascensor.  Se trata de una excelente oportunidad llave en mano en Chamartín: una vivienda amplia, exterior y muy luminosa, completamente renovada y con inmejorables conexiones, ideal para quienes desean estrenar piso en una de las zonas más consolidadas de Madrid sin asumir obras ni tiempos de espera. Las imágenes mostradas corresponden a renders del proyecto y el resultado final puede variar. Su ubicación es especialmente estratégica, junto al intercambiador de Avenida de América, con acceso inmediato a la M-30 y la A-2, y rodeada de colegios, comercios, servicios sanitarios y una variada oferta gastronómica. Ubicado en la prestigiosa zona de Prosperidad en Chamartín, Madrid, este exclusivo inmueble ofrece un estilo de vida de lujo en una de las áreas más codiciadas de la capital española. Chamartín es ideal para aquellos que buscan una combinación de modernidad y tradición, con fácil acceso a las mejores experiencias culturales y gastronómicas que Madrid tiene para ofrecer. Chamartín destaca por su ambiente tranquilo y sofisticado, ofreciendo un refugio sereno dentro del dinamismo de Madrid. Vivir aquí significa disfrutar de lo mejor de ambos mundos: la tranquilidad de un barrio residencial con la vibrante vida de la ciudad a un paso. Este enclave es una invitación a descubrir un estilo de vida sin igual, donde cada día se convierte en una experiencia única.",
+      "suggestedTexts": {
+        "title": "Piso en Calle del Corazón de María, Prosperidad, Madrid",
+        "subtitle": null
+      },
+      "multimedia": {
+        "images": [
+          {
+            "url": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7Uedz6bdz73dwYIeoCj93oGJSXI9Zuoyw?Expires=1796256580&Signature=MEUCIEdASg8fe7OmGV70lMUolaIvVVgatWzuTPe7yHjhODuXAiEAyyLw~xkldNxuK2kydA9EWWBSVwVfCK4ATxI9RKTqMrs_&Key-Pair-Id=K20EOYVFELHOX5",
+            "tag": "livingRoom",
+            "localizedName": null,
+            "multimediaId": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null,
+            "width": null,
+            "height": null
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://st3v.idealista.com/9f/2f/5d/1447327461.mp4",
+            "thumbnail": "https://st3v.idealista.com/9f/2f/5d/1447327461.jpg",
+            "multimediaId": 1447327461,
+            "hasExternalVideoPlayer": false,
+            "isProfessionalVideo": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null
+          }
+        ],
+        "virtual3DTours": [
+          {
+            "url": "https://my.matterport.com/show/?m=enzC5my4Vji&lang=es",
+            "thumbnail": "https://img4.idealista.com/s/v1/yLv6QcFaPGZ6ndqtd3fIzk6Adwsl4inLwTKbMiVSd6Ml4khBqGDIaJvI4s5m5JvBd7Uedz6bdz73dwYIeoCj93oGJSXI9Zuoyw?Expires=1796256580&Signature=MEUCIEdASg8fe7OmGV70lMUolaIvVVgatWzuTPe7yHjhODuXAiEAyyLw~xkldNxuK2kydA9EWWBSVwVfCK4ATxI9RKTqMrs_&Key-Pair-Id=K20EOYVFELHOX5",
+            "category": "3d",
+            "tourType": null,
+            "creationDate": null,
+            "deeplinkUrl": null,
+            "madeByIdealista": null
+          }
+        ],
+        "hasMultimediasMadeByIdealista": null,
+        "homestagings": [
+          {
+            "original": {
+              "multimediaId": 1429632137
+            },
+            "rendered": {
+              "multimediaId": 1496964052
+            }
+          }
+        ]
+      },
+      "contactInfo": {
+        "commercialName": "Engel & Völkers Madrid",
+        "contactName": "Engel & Völkers Madrid MMC",
+        "userType": "professional",
+        "agencyLogo": "https://st3.idealista.com/56/f1/09/engel-volkers-madrid.gif",
+        "contactMethod": "all",
+        "micrositeShortName": "engel-volkers-madrid",
+        "totalAds": 0,
+        "phone1": {
+          "phoneNumber": "919386811",
+          "formattedPhone": "919 38 68 11",
+          "prefix": "34",
+          "phoneNumberForMobileDialing": "+34919386811",
+          "nationalNumber": true
+        },
+        "phone2": null,
+        "needLoginForContact": false,
+        "needLoginForPhone": false
+      },
+      "hasVideo": true,
+      "hasPlan": true,
+      "has3DTour": true,
+      "has360": false,
+      "hasStaging": true,
+      "labels": [],
       "highlight": {
         "groupDescription": "Top+"
       },
